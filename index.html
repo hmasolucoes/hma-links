@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Página de links premium da HMA Soluções Digitais: avaliação no Google em destaque, botões de WhatsApp, Instagram, site e e-mail, chave Pix para copiar, carrossel 3D dos serviços com detalhes e preços, e carrossel do portfólio com páginas de links, sites e displays NFC. Visual escuro com anel neon azul, esfera de vidro e painéis de vidro fosco, como um link na bio de alto padrão.">
 <meta name="description" content="Tecnologia estratégica para negócios locais. Sites, páginas de links, displays NFC, sistemas e Google Meu Negócio em Barreiras-BA.">
 <meta name="theme-color" content="#02040a">
-<link rel="icon" href="logo-hma.png">
+<link rel="icon" href="logo-hma.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
 <style>
@@ -204,13 +204,7 @@ footer .lg{width:150px;margin:22px auto 8px;opacity:.9}
 footer small{color:var(--g2)}
 
 /* abertura */
-.boot{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#02040a;transition:opacity .6s,visibility .6s;animation:bootout .6s 1.9s forwards;pointer-events:none}
-@keyframes bootout{to{opacity:0;visibility:hidden}}
-.boot.out{opacity:0;visibility:hidden}
-.boot svg{width:min(220px,58vw);overflow:visible}
-.boot circle{fill:none;stroke:url(#bg1);stroke-width:3;stroke-dasharray:640;stroke-dashoffset:640;filter:drop-shadow(0 0 8px #3fd2ff);animation:draw 1.2s .1s var(--ease) forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
-.boot img{position:absolute;width:min(120px,32vw);opacity:0;animation:fade .6s .7s forwards}
 @keyframes fade{to{opacity:1}}
 
 @media (min-width:900px){
@@ -220,19 +214,17 @@ footer small{color:var(--g2)}
 @media (prefers-reduced-motion:reduce){
  *,*::before,*::after{animation:none!important;transition:none!important}
  .lay{opacity:1;transform:none;filter:none}
- .boot{display:none}
 }
 </style>
 </head>
 <body>
-<div class="boot" id="boot" aria-hidden="true"><svg viewBox="0 0 220 220"><defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fd2ff"/><stop offset=".6" stop-color="#0a6cff"/><stop offset="1" stop-color="#7b5cff"/></linearGradient></defs><circle cx="110" cy="110" r="100" transform="rotate(-90 110 110)"/></svg><img src="logo-hma.png" alt=""></div>
 
 <div class="bg" aria-hidden="true"><div class="tex t1"></div><div class="tex t2"></div><div class="lit l1"></div><div class="lit l2"></div><div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div><div class="grain"></div></div>
 
 <main>
  <div class="col">
   <header class="hero">
-   <div class="ringw"><img src="logo.png" alt="HMA Soluções Digitais" width="290" height="120"></div>
+   <div class="ringw"><img src="logo.webp" alt="HMA Soluções Digitais" width="290" height="120"></div>
    <div class="tx">
    <h1>Seu cliente procura,<br><em>fazemos ele te encontrar!</em></h1>
    <p class="sub">Presença digital completa para o seu negócio: Gestão Google Business, Display NFC personalizado, HUB comercial interativo, sites e sistemas.</p>
@@ -326,11 +318,11 @@ const S=[
 /* portfólio */
 const HUB=[['h26','Superavit Contabilidade','https://hmasolucoes.github.io/superavit/'],['h01','Dra. Fernanda Bruno','https://hmasolucoesdigitais.github.io/fernandabruno/'],['h02',"Luah's Semijoias",'https://hmasolucoes.github.io/luahs-barreiras/'],['h03','China do Oeste','https://hmasolucoes.github.io/china-do-oeste/'],['h14','K.A. Conceito','https://hmasolucoes.github.io/ka-conceito/'],['h06','Academia Superação','https://hmasolucoes.github.io/academia-superacao/'],['h09','Gelatos Gourmet','https://hmasolucoes.github.io/gelatos-gourmet/'],['h10',"Temakeria D'Oeste",'https://hmasolucoes.github.io/temakeria-doeste/'],['h24','Luz do Sol Cosméticos','https://hmasolucoes.github.io/luzdosol/'],['h12','Multi-Tech','https://hmasolucoes.github.io/multi-tech/'],['h13','Mercatto Delícia','https://hmasolucoes.github.io/mercatto-delicia/'],['h23','Atacado Peixoto','https://hmasolucoes.github.io/atacadopeixoto/'],['h25','Studio Femme Belli','https://hmasolucoes.github.io/studiofemmebelli/']];
 const PF={
- hub:HUB.map(([k,t,u])=>({t,d:'Página de links',c:`img/pf/${k}-t.jpg`,full:`img/pf/${k}.jpg`,u})),
- sites:[{t:'Divina Personal Chef',d:'Site imersivo + agendamento',c:'img/pf/sites-divina.jpg',u:'https://divinatemperar.com.br/'},{t:'Mutá Tattoo & Piercing',d:'Site imersivo',c:'img/pf/sites-muta.jpg'},{t:'Multi-Tech',d:'Site institucional com catálogo',c:'img/pf/sites-mt.jpg'},{t:'Espaço Terapêutico Luana Neves',d:'Landing page',c:'img/pf/luana1.jpg',u:'https://luananeves.bolt.host'}],
+ hub:HUB.map(([k,t,u])=>({t,d:'Página de links',c:`img/pf/${k}-t.webp`,full:`img/pf/${k}.webp`,u})),
+ sites:[{t:'Divina Personal Chef',d:'Site imersivo + agendamento',c:'img/pf/sites-divina.webp',u:'https://divinatemperar.com.br/'},{t:'Mutá Tattoo & Piercing',d:'Site imersivo',c:'img/pf/sites-muta.webp'},{t:'Multi-Tech',d:'Site institucional com catálogo',c:'img/pf/sites-mt.webp'},{t:'Espaço Terapêutico Luana Neves',d:'Landing page',c:'img/pf/luana1.webp',u:'https://luananeves.bolt.host'}],
  nfc:[...[['visao','Instituto Visão Solidária'],['temakeria',"Temakeria D'Oeste"],['ka','K.A. Conceito'],['multitech','Multi-Tech'],['luahs',"Luah's Semijoias"],['fernanda','Dra. Fernanda Bruno'],['femmebelli','Studio Femme Belli'],['luzdosol','Luz do Sol Cosméticos'],['luzdosol-pop','Luz do Sol Pop'],['china','China do Oeste'],['gelatos','Gelatos Gourmet'],['superacao','Academia Superação'],['oticas-reis','Óticas Reis'],['neto','Martelinho de Ouro Neto'],['tapiocaria','Tapiocaria da Paizinha']].map(([k,t])=>['c-'+k,t]),
   ...[['padrao-google','Modelo Google',10],['jakson','Barbearia Jakson'],['hma','HMA Soluções Digitais'],['portela-car','Portela Car'],['daniel-barber','Daniel Barber'],['casa-triunfante','Casa Triunfante'],['indio-barber','O Índio Barbearia'],['clube-alicate','Clube Alicate'],['malta','Malta'],['luna-baby','Luna Baby'],['tabacaria-cais','Tabacaria do Cais'],['rodrigo-lanches','Rodrigo Lanches'],['marmita-delza','Marmita da Delza'],['salao-mattos','Salão Mattos'],['barbearia-mattos','Barbearia Mattos'],['mello-pelegrini','Mello Pelegrini'],['casa-pelegrini','Casa Pelegrini'],['bordados','Bordados & Cia'],['spa-beauty','Spa Beauty'],['isy','Espaço Isy'],['luana-neves','Luana Neves'],['igor','Studio Igor Soares'],['henrique-motos','Henrique Motos'],['planeta-motos','Planeta Motos'],['auto-escola','Autoescola Barreiras'],['zhurka','Zhurka']].map(([k,t,n])=>['d-'+k,t,n])]
-  .map(([k,t,n])=>({t,d:n?`Mais de ${n} empresas com este modelo`:'Display NFC',c:`img/pf/${k}.jpg`,n}))
+  .map(([k,t,n])=>({t,d:n?`Mais de ${n} empresas com este modelo`:'Display NFC',c:`img/pf/${k}.webp`,n}))
 };
 const PFI={hub:'+ de 40 HUBs Comerciais.',sites:'Sites imersivos, institucionais e landing pages.',nfc:'+ de 50 displays NFC.'};
 
@@ -375,9 +367,9 @@ document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',(
 /* serviços */
 const svcT=$('#svcT'),svcD=$('#svcD');
 carousel(svcT,i=>{svcD.textContent=S[i].d},(i,c)=>openSheet(c,svcHTML(S[i])));
-svcT._set(S.map((s,i)=>`<div class="slot"><button class="card" type="button" data-i="${i}" aria-label="${esc(s.t)}"><div class="fr">${frame(`img/${s.img}.jpg`,s.t)}<div class="pill"><b>${esc(s.t)}</b><small>${esc(s.c)}</small></div></div></button></div>`).join(''));
+svcT._set(S.map((s,i)=>`<div class="slot"><button class="card" type="button" data-i="${i}" aria-label="${esc(s.t)}"><div class="fr">${frame(`img/${s.img}.webp`,s.t)}<div class="pill"><b>${esc(s.t)}</b><small>${esc(s.c)}</small></div></div></button></div>`).join(''));
 function svcHTML(s){
- const media=s.vid?`<div class="media"><video src="img/${s.vid}.mp4" poster="img/${s.vid}.jpg" controls playsinline muted preload="none"></video></div>`:`<div class="media${s.wide?'':' r45'}">${frame(`img/${s.img}.jpg`,s.t).replace(/ loading="lazy"/g,'')}</div>`;
+ const media=s.vid?`<div class="media"><video src="img/${s.vid}.mp4" poster="img/${s.vid}.webp" controls playsinline muted preload="none"></video></div>`:`<div class="media${s.wide?'':' r45'}">${frame(`img/${s.img}.webp`,s.t).replace(/ loading="lazy"/g,'')}</div>`;
  const mods=s.m.map(([n,p,sp,from,mo])=>`<div class="mod"><div><b>${esc(n)}</b><small>${esc(sp)}</small></div><span class="pr">${from?'<i>a partir de</i>':''}${R(p)}${mo?'<i>por mês</i>':''}</span></div>`).join('');
  return `${media}<p class="cat">${esc(s.c)}</p><h3>${esc(s.t)}</h3><p class="lead">${esc(s.d)}</p><div class="mods">${mods}</div>${s.n.length?`<ul class="notes">${s.n.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
   <a class="wa-cta" href="${wa(`Olá! Vim pela página de links da HMA e quero saber mais sobre ${s.t}.`)}" target="_blank" rel="noopener">${WAI}Pedir orçamento no WhatsApp</a>
@@ -429,9 +421,6 @@ setTimeout(()=>{try{const W=1400,H=1000,c=document.createElement('canvas');c.wid
   if(a<.12)continue;x.fillStyle=`rgba(${60+a*70|0},${130+a*100|0},255,${(a*.9).toFixed(2)})`;const z=1+a*1.4;x.fillRect(px,y,z,z)}
  const u=c.toDataURL('image/png');document.querySelectorAll('.tex').forEach(t=>t.style.backgroundImage=`url(${u})`)}catch(e){}},60);
 /* abertura: o anel se desenha, a logo acende */
-const boot=$('#boot');let seen=false;try{seen=sessionStorage.getItem('hmaBoot')}catch{}
-if(seen||matchMedia('(prefers-reduced-motion:reduce)').matches)boot.remove();
-else{try{sessionStorage.setItem('hmaBoot',1)}catch{}const out=()=>{boot.classList.add('out');setTimeout(()=>boot.remove(),700)};setTimeout(out,1700);boot.addEventListener('click',out)}
 }
 </script>
 </body>

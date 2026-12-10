@@ -1,328 +1,430 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HMA Soluções Digitais | Hub Comercial</title>
-<meta name="description" content="Hub comercial da HMA Soluções Digitais, Barreiras - BA: Google Meu Negócio, Cartão Digital Interativo, plaquinha NFC, sites e mais.">
-<meta name="theme-color" content="#05070D">
-<link rel="icon" href="logo.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HMA Soluções Digitais · Links</title>
+<meta name="claude:search" content="Página de links premium da HMA Soluções Digitais: avaliação no Google em destaque, botões de WhatsApp, Instagram, site e e-mail, chave Pix para copiar, carrossel 3D dos serviços com detalhes e preços, e carrossel do portfólio com páginas de links, sites e displays NFC. Visual escuro com anel neon azul, esfera de vidro e painéis de vidro fosco, como um link na bio de alto padrão.">
+<meta name="description" content="Tecnologia estratégica para negócios locais. Sites, páginas de links, displays NFC, sistemas e Google Meu Negócio em Barreiras-BA.">
+<meta name="theme-color" content="#02040a">
+<link rel="icon" href="logo-hma.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{--bg:#05070D;--blue:#0072FF;--blue2:#3D9BFF;--ice:#CFE3FF;--text:#EAF1FF;--mut:#8D9BB5;--glass:rgba(14,22,40,.62);--line:rgba(80,140,255,.22);--fd:"Sora",system-ui,sans-serif;--fb:"Inter",system-ui,sans-serif}
-*{box-sizing:border-box}
-html{background:var(--bg)}
-body{margin:0;min-height:100vh;color:var(--text);font:400 15px/1.5 var(--fb);position:relative;overflow-x:hidden;background:
- radial-gradient(900px 520px at 50% -8%,rgba(0,114,255,.34),transparent 62%),
- radial-gradient(600px 460px at 100% 38%,rgba(0,90,220,.16),transparent 70%),
- radial-gradient(600px 460px at 0% 72%,rgba(0,114,255,.14),transparent 70%),var(--bg)}
-.bg{position:fixed;inset:0;z-index:0;pointer-events:none}
-.grid{background-image:linear-gradient(rgba(70,130,255,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(70,130,255,.075) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse 75% 70% at 50% 28%,#000 25%,transparent 78%);mask-image:radial-gradient(ellipse 75% 70% at 50% 28%,#000 25%,transparent 78%)}
-.vig{background:radial-gradient(ellipse at 50% 40%,transparent 55%,rgba(0,0,0,.55) 100%)}
-.scan{background:linear-gradient(180deg,transparent,rgba(0,114,255,.10),transparent);height:240px;animation:scan 9s linear infinite;inset:auto 0 auto 0;top:-240px}
-@keyframes scan{to{transform:translateY(calc(100vh + 480px))}}
-.wrap{position:relative;z-index:1;max-width:440px;margin:0 auto;padding:44px max(16px,env(safe-area-inset-right)) 48px max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;align-items:center;gap:18px}
-.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;margin-bottom:6px}
-.logo{width:min(290px,78%);height:auto;filter:drop-shadow(0 0 26px rgba(0,114,255,.55))}
-.bio{margin:0;max-width:100%;color:var(--ice);font-size:14px;line-height:1.45;text-wrap:pretty}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(0,114,255,.10);font-size:12.5px;color:var(--ice);letter-spacing:.02em}
-.dot{width:8px;height:8px;border-radius:50%;background:#37E39A;box-shadow:0 0 0 0 rgba(55,227,154,.7);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(55,227,154,0)}100%{box-shadow:0 0 0 0 rgba(55,227,154,0)}}
-.socials{display:flex;gap:12px;margin-top:2px}
-.socials a{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--glass);border:1px solid var(--line);color:var(--ice);transition:.25s}
-.socials a:hover{transform:translateY(-3px);border-color:var(--blue2);box-shadow:0 8px 24px rgba(0,114,255,.35);color:#fff}
-.socials svg{width:22px;height:22px;fill:currentColor}
-.h2{align-self:flex-start;margin:10px 4px 0;font:700 12px var(--fd);letter-spacing:.2em;text-transform:uppercase;color:var(--blue2)}
-.card{position:relative;width:100%;border-radius:20px;padding:1px;background:linear-gradient(140deg,rgba(61,155,255,.75),rgba(0,114,255,.12) 38%,rgba(61,155,255,.08) 62%,rgba(61,155,255,.6));text-decoration:none;color:inherit;display:block;transition:transform .25s,box-shadow .25s;animation:in .7s both}
-.card:nth-of-type(2){animation-delay:.08s}.card:nth-of-type(3){animation-delay:.16s}.card:nth-of-type(4){animation-delay:.24s}.card:nth-of-type(5){animation-delay:.32s}
-@keyframes in{from{opacity:0;transform:translateY(14px)}}
-.card:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(0,114,255,.28)}
-.in{border-radius:19px;background:linear-gradient(180deg,rgba(15,25,46,.92),rgba(8,13,26,.94));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:18px;display:flex;align-items:center;gap:14px;overflow:hidden;position:relative}
-.ic{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#0a58d6,#0072FF);box-shadow:0 6px 18px rgba(0,114,255,.45)}
-.ic svg{width:24px;height:24px;fill:#fff}
-.ic.off,.main .ic.off{background:#fff!important;box-shadow:0 6px 18px rgba(0,0,0,.35)}
-.ic.off svg{width:28px;height:28px}
-.socials a.off{background:#fff;border-color:#fff}
-.socials a.off:hover{box-shadow:0 8px 24px rgba(0,114,255,.45)}
-.t{flex:1;min-width:0}
-.t b{display:block;font:700 16.5px var(--fd);letter-spacing:-.01em}
-.t span{display:block;color:var(--mut);font-size:13px;line-height:1.4;margin-top:2px}
-.go{flex:none;color:var(--blue2);font:700 20px var(--fd)}
-.feat .in{flex-direction:column;align-items:stretch;gap:16px}
-.feat .top{display:flex;align-items:center;gap:14px}
-.feat .in::after,.main .in::after{content:"";position:absolute;top:0;left:-60%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(120,180,255,.13),transparent);transform:skewX(-18deg);animation:sheen 5.5s ease-in-out infinite}
-@keyframes sheen{0%,55%{left:-60%}100%{left:130%}}
-.svcs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.svc{padding:11px 12px;border-radius:12px;border:1px solid rgba(80,140,255,.2);background:rgba(0,114,255,.07)}
-.svc b{display:block;font:600 12.6px/1.25 var(--fb);color:#fff}
-.svc i{display:block;margin-top:3px;font:normal 600 11.5px var(--fb);color:var(--blue2)}
-.more{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;border-radius:12px;background:linear-gradient(135deg,#0a58d6,#0072FF);font:700 14px var(--fd);color:#fff;box-shadow:0 8px 22px rgba(0,114,255,.4)}
-.main .in{background:linear-gradient(135deg,#0a58d6,#0072FF 70%,#2e90ff)}
-.main .t span{color:#d8e8ff}.main .go{color:#fff}
-.main .ic{background:rgba(255,255,255,.16);box-shadow:none}
-.stars{color:#FBBC04;letter-spacing:2px;font-size:14px}
-.pix .in{flex-direction:column;align-items:stretch;gap:12px}
-.pix .row{display:flex;align-items:center;gap:14px}
-.key{font:600 13.5px/1.35 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ice);word-break:break-all;padding:12px 14px;border-radius:12px;background:rgba(0,114,255,.08);border:1px dashed rgba(80,140,255,.4);user-select:all}
-.btn{font:700 14.5px var(--fd);border:0;cursor:pointer;color:#fff;padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,#0a58d6,#0072FF);box-shadow:0 8px 22px rgba(0,114,255,.4);transition:.2s}
-.btn:hover{filter:brightness(1.1)}
-.btn:focus-visible,.card:focus-visible,.socials a:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.st{margin:0;min-height:1.3em;font-size:12.5px;color:var(--mut)}
-.foot{margin-top:14px;text-align:center;color:var(--mut);font-size:12.5px;line-height:1.7}
-.foot b{display:block;color:var(--ice);font:700 14px var(--fd);margin-bottom:4px}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.circuit{opacity:.5;background:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360' viewBox='0 0 360 360' fill='none' stroke='%230072FF' stroke-opacity='.35' stroke-width='1.4'%3E%3Cpath d='M0 60h70l22 22h60M120 0v40l30 30h90M360 150h-80l-24 24h-50l-30 30M60 360v-70l30-30h70M200 360v-50l24-24h90M0 250h40l20-20'/%3E%3Cg fill='%230a1830'%3E%3Ccircle cx='70' cy='60' r='4'/%3E%3Ccircle cx='152' cy='82' r='4'/%3E%3Ccircle cx='240' cy='70' r='4'/%3E%3Ccircle cx='280' cy='150' r='4'/%3E%3Ccircle cx='160' cy='204' r='4'/%3E%3Ccircle cx='160' cy='260' r='4'/%3E%3Ccircle cx='314' cy='286' r='4'/%3E%3Ccircle cx='40' cy='250' r='4'/%3E%3C/g%3E%3C/svg%3E");background-size:360px 360px;-webkit-mask-image:linear-gradient(#000 0,#000 40%,transparent 95%);mask-image:linear-gradient(#000 0,#000 40%,transparent 95%)}
-.noise{opacity:.07;mix-blend-mode:screen;background:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .6 0 0 0 0 .75 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%2523n)'/%3E%3C/svg%3E")}
-.sub{align-self:flex-start;margin:2px 4px -6px;color:var(--mut);font-size:13px}
-.shot{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#000;cursor:zoom-in;box-shadow:0 10px 30px rgba(0,0,0,.45)}
-.shot img{display:block;width:100%;height:auto}
-.lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.93);display:grid;place-items:center;padding:12px;cursor:zoom-out}
-.lb[hidden]{display:none}
-.lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
-.ph{position:relative;flex:none;width:236px;height:480px;border:8px solid #10151f;border-radius:36px;background:#0b1220;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 18px 44px rgba(0,0,0,.55)}
-.ph::before{content:"Carregando prévia…";position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-size:12.5px}
-.ph iframe{position:absolute;top:0;left:0;width:390px;height:822px;border:0;background:#fff;transform:scale(.564);transform-origin:0 0;pointer-events:none}
-.dvc{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;padding:0 14px 44px;text-align:center;background:radial-gradient(120% 70% at 50% 0%,#2f5a43 0%,#1a3426 55%,#0e1f16 100%);color:#F3E9D2;font-family:Georgia,"Times New Roman",serif}
-.dvc .ar{position:absolute;top:34px;width:58px;height:150px;border:1.5px solid #D9BE7A;border-radius:60px 60px 6px 6px;box-shadow:0 0 18px rgba(217,190,122,.35),inset 0 0 22px rgba(217,190,122,.12);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(0,0,0,.25))}
-.dvc .a1{left:14px;top:64px;height:128px}.dvc .a2{left:50%;margin-left:-35px;width:70px;height:170px}.dvc .a3{right:14px;top:64px;height:128px}
-.dvc p{margin:0}.dk{font:600 9px Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#D9BE7A;margin-bottom:8px!important}
-.dn{font-size:50px;font-style:italic;line-height:1;color:#F7EEDC}.ds{font:600 11px Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#D9BE7A}
-.dl{font:400 11px/1.5 Inter,sans-serif;color:#B9CDBF;margin-top:10px!important}
-.ph a{position:absolute;inset:0;z-index:2}
-.one{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
-.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding:4px 6px 14px;-webkit-overflow-scrolling:touch}
-.rail::-webkit-scrollbar{height:6px}.rail::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px}
-.item{flex:none;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--ice);font:700 13px var(--fd)}
-.ic.fav{background:#000;box-shadow:0 6px 18px rgba(0,114,255,.45),inset 0 0 0 1px rgba(80,140,255,.35)}
-.ic.fav svg{width:30px;height:30px}
-.opn{display:flex;align-items:center;justify-content:center;width:100%;padding:13px 16px;border-radius:12px;background:linear-gradient(135deg,#0a58d6,#0072FF);font:700 14px var(--fd);color:#fff;text-decoration:none;box-shadow:0 8px 22px rgba(0,114,255,.4)}
-.pf summary{list-style:none;cursor:pointer}.pf summary::-webkit-details-marker{display:none}
-.pf[open] summary.in{border-radius:19px 19px 0 0}
-.pf .go{transition:transform .25s}.pf[open] .go{transform:rotate(45deg)}
-.pfb{background:linear-gradient(180deg,rgba(8,13,26,.94),rgba(8,13,26,.97));border-radius:0 0 19px 19px;padding:4px 14px 18px;display:flex;flex-direction:column;align-items:center;gap:16px}
+/* VOICE: premium, noturno, confiante; a própria página é a vitrine do que a HMA entrega.
+   IDEA: um aparelho de vidro aceso no escuro: anel neon, esfera de vidro, painéis foscos.
+   PICTURE: anel neon girando com a esfera de vidro e a logo; cortinas de luz azul atrás.
+   COLOUR and TYPE: preto #02040a, azul HMA #0a6cff, ciano #3fd2ff, toque de violeta #7b5cff, cinzas; Montserrat 800 + Inter.
+   LAYOUT: coluna central de 480px; carrosséis curvos de serviços e portfólio sangram até 1180px. */
+:root{color-scheme:dark;--bg:#02040a;--ink:#eaf2ff;--mut:#93a3bd;--g2:#5d6b82;--blue:#0a6cff;--blue2:#3d8bff;--cy:#3fd2ff;--vi:#7b5cff;--glass:rgba(20,32,58,.42);--line:rgba(120,170,255,.16);--fd:"Montserrat",system-ui,sans-serif;--fb:"Inter",system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg);-webkit-tap-highlight-color:transparent}
+body{margin:0;color:var(--ink);font:400 15.5px/1.5 var(--fb);overflow-x:clip;background:var(--bg)}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:12px}
 
-/* ===== HUB COMERCIAL ===== */
-html{scroll-behavior:smooth}
-body{padding-bottom:84px}
-.hub{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:0 18px 40px}
-.hh{position:relative;text-align:center;padding:46px 0 26px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.ringw{position:relative;width:min(260px,70vw);aspect-ratio:1;display:grid;place-items:center}
-.ringw::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 55%,rgba(61,155,255,.0) 55%,#3D9BFF 78%,#CFE3FF 90%,transparent 100%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));animation:spin 7s linear infinite;filter:drop-shadow(0 0 10px rgba(61,155,255,.9))}
-.ringw::after{content:"";position:absolute;inset:14px;border-radius:50%;border:1px solid rgba(80,140,255,.25);box-shadow:0 0 60px rgba(0,114,255,.35),inset 0 0 50px rgba(0,114,255,.18)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.ringw img{position:relative;width:62%;height:auto;filter:drop-shadow(0 0 22px rgba(0,114,255,.6))}
-.kick{margin:0;font:700 11.5px var(--fd);letter-spacing:.28em;text-transform:uppercase;color:var(--blue2)}
-.hh h1{margin:0;font:800 clamp(30px,6.4vw,58px)/1.06 var(--fd);letter-spacing:-.03em;text-wrap:balance;background:linear-gradient(180deg,#fff,#b9cdf0);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hh h1 em{font-style:normal;background:linear-gradient(180deg,#8fc2ff,#0072FF);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{margin:0;max-width:620px;color:var(--ice);font-size:clamp(14.5px,2.4vw,17px);line-height:1.55;text-wrap:pretty}
-.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:6px}
-.b1,.b2{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:14px;font:700 15px var(--fd);text-decoration:none;color:#fff;transition:transform .2s,box-shadow .2s}
-.b1{background:linear-gradient(135deg,#0a58d6,#0072FF 70%,#2e90ff);box-shadow:0 12px 32px rgba(0,114,255,.5),inset 0 1px 0 rgba(255,255,255,.35)}
-.b1::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg);animation:sheen 4.5s ease-in-out infinite}
-.b2{border:1px solid var(--line);background:var(--glass);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-.b1:hover,.b2:hover{transform:translateY(-2px)}
-.b1 svg{width:22px;height:22px;background:#fff;border-radius:50%;padding:3px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 8px}
-.st3{padding:16px 8px;text-align:center;border-radius:18px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(15,25,46,.7),rgba(8,13,26,.8))}
-.st3 b{display:block;font:800 clamp(22px,5vw,34px)/1 var(--fd);color:#fff}
-.st3 b span{color:var(--blue2)}
-.st3 i{display:block;margin-top:6px;font:normal 500 clamp(11px,2.4vw,13px)/1.3 var(--fb);color:var(--mut)}
-.sec{margin:46px 0 0}
-.eb{margin:0 0 8px;font:700 11.5px var(--fd);letter-spacing:.26em;text-transform:uppercase;color:var(--blue2)}
-.sec h2{margin:0 0 8px;font:800 clamp(24px,5vw,38px)/1.1 var(--fd);letter-spacing:-.02em;text-wrap:balance}
-.sec>p.sd{margin:0 0 22px;color:var(--mut);max-width:620px;text-wrap:pretty}
-.jr{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;counter-reset:j}
-.jr div{position:relative;padding:18px 14px;border-radius:18px;border:1px solid var(--line);background:rgba(14,22,40,.55)}
-.jr div::before{counter-increment:j;content:counter(j);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;margin-bottom:10px;background:linear-gradient(145deg,#0a58d6,#0072FF);font:800 14px var(--fd);box-shadow:0 6px 16px rgba(0,114,255,.45)}
-.jr b{display:block;font:700 15px var(--fd)}.jr span{display:block;margin-top:4px;color:var(--mut);font-size:13px;line-height:1.4}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.sv{position:relative;padding:22px 20px;border-radius:22px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(180deg,rgba(15,25,46,.92),rgba(8,13,26,.95));border:1px solid var(--line);box-shadow:0 14px 34px rgba(0,0,0,.4);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
-.sv::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(140deg,rgba(61,155,255,.7),transparent 40%,rgba(61,155,255,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
-.sv:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(0,114,255,.28)}
-.sv .ic{width:50px;height:50px}.sv .ic svg{fill:none;width:25px;height:25px}
-.sv h3{margin:4px 0 0;font:700 18px var(--fd);letter-spacing:-.01em}
-.sv p{margin:0;color:var(--mut);font-size:13.8px;line-height:1.5;flex:1}
-.pr{font:500 13px var(--fb);color:var(--blue2)}.pr b{font:800 22px var(--fd);color:#fff}
-.go2{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;border-radius:12px;background:rgba(0,114,255,.14);border:1px solid rgba(80,140,255,.35);color:#fff;text-decoration:none;font:700 14px var(--fd);transition:.2s}
-.go2:hover{background:linear-gradient(135deg,#0a58d6,#0072FF)}
-.more2{margin:16px 2px 0;color:var(--mut);font-size:13.5px;text-align:center}
-.pk{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.pkc{position:relative;padding:24px 22px;border-radius:24px;border:1px solid rgba(80,140,255,.45);background:radial-gradient(120% 80% at 0 0,rgba(0,114,255,.22),transparent 60%),linear-gradient(180deg,rgba(15,25,46,.95),rgba(8,13,26,.97));box-shadow:0 18px 44px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:12px}
-.pkc.top{border-color:#6fb0ff;box-shadow:0 0 0 1px rgba(111,176,255,.35),0 20px 52px rgba(0,114,255,.35)}
-.tagp{position:absolute;top:-12px;left:20px;padding:5px 12px;border-radius:999px;background:linear-gradient(135deg,#0a58d6,#2e90ff);font:700 11px var(--fd);letter-spacing:.08em;text-transform:uppercase}
-.pkc h3{margin:0;font:800 21px var(--fd)}
-.pkc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.pkc li{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;background:rgba(0,114,255,.08);border:1px solid rgba(80,140,255,.18);font-size:13.5px}
-.pkc li b{color:#fff;font-weight:600}.pkc li span{color:var(--blue2);font-weight:600}
-.tot{display:flex;flex-direction:column;gap:2px;margin-top:4px}
-.tot small{color:var(--mut);font-size:12.5px}.tot s{color:var(--mut)}
-.tot strong{font:800 28px var(--fd)}.tot strong em{font:600 13px var(--fb);font-style:normal;color:#37E39A}
-.fqs{display:flex;flex-direction:column;gap:10px;max-width:760px}
-.fq{border-radius:16px;border:1px solid var(--line);background:rgba(14,22,40,.6)}
-.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;font:700 15px var(--fd)}
-.fq summary::-webkit-details-marker{display:none}.fq summary i{font:700 22px var(--fd);color:var(--blue2);transition:transform .25s;font-style:normal}
-.fq[open] summary i{transform:rotate(45deg)}.fq p{margin:0;padding:0 18px 18px;color:var(--mut);font-size:14px;line-height:1.6}
-.pfw{border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(8,13,26,.9),rgba(8,13,26,.97));padding:22px 14px 8px;display:flex;flex-direction:column;align-items:center;gap:16px}
-.pfw .rail{max-width:100%}
-.fin{margin-top:46px;text-align:center;padding:34px 20px;border-radius:28px;border:1px solid rgba(111,176,255,.5);background:radial-gradient(90% 120% at 50% 0,rgba(0,114,255,.35),transparent 70%),linear-gradient(180deg,rgba(15,25,46,.95),rgba(6,10,20,.98));box-shadow:0 24px 60px rgba(0,114,255,.25)}
-.fin h2{margin:0 0 8px;font:800 clamp(24px,5vw,38px)/1.1 var(--fd);text-wrap:balance}.fin p{margin:0 auto 18px;max-width:520px;color:var(--ice)}
-.ctr{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.ctr a{display:flex;align-items:center;gap:8px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);background:var(--glass);color:var(--ice);text-decoration:none;font:600 13.5px var(--fb)}
-.ctr a svg{width:20px;height:20px}
-.pixb{max-width:420px;margin:22px auto 0;text-align:left}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.rv.on{opacity:1;transform:none}
-.fab{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,transparent,rgba(5,7,13,.92) 40%);display:flex;justify-content:center;pointer-events:none}
-.fab a{pointer-events:auto;display:flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;background:linear-gradient(135deg,#0a58d6,#0072FF);color:#fff;text-decoration:none;font:700 15px var(--fd);box-shadow:0 12px 32px rgba(0,114,255,.55),inset 0 1px 0 rgba(255,255,255,.35)}
-.fab svg{width:24px;height:24px;background:#fff;border-radius:50%;padding:3px}
-@media(max-width:860px){.grid3{grid-template-columns:1fr 1fr}.jr{grid-template-columns:1fr 1fr}.pk{grid-template-columns:1fr}}
-@media(max-width:560px){.grid3{grid-template-columns:1fr}.cta a{width:100%;justify-content:center}}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+/* fundo: cortinas de luz, esfera de brilho, grão */
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.streaks-old{position:absolute;left:50%;top:-10vh;width:min(1200px,160vw);height:78vh;transform:translateX(-50%);opacity:.55;
+ background:repeating-linear-gradient(90deg,rgba(0,0,0,0) 0 14px,rgba(40,140,255,.55) 18px,rgba(0,0,0,0) 26px,rgba(63,210,255,.35) 31px,rgba(0,0,0,0) 40px,rgba(10,108,255,.6) 47px,rgba(0,0,0,0) 58px);
+ filter:blur(9px);-webkit-mask:radial-gradient(60% 70% at 50% 0%,#000 30%,transparent 75%);mask:radial-gradient(60% 70% at 50% 0%,#000 30%,transparent 75%);animation:sway 14s ease-in-out infinite alternate}
+@keyframes sway{to{transform:translateX(-47%) scaleX(1.06)}}
+.glow{position:absolute;border-radius:50%;filter:blur(70px)}
+.g1{width:520px;height:520px;left:50%;top:6vh;margin-left:-260px;background:radial-gradient(circle,rgba(10,108,255,.45),transparent 65%)}
+.g2{width:420px;height:420px;right:-160px;top:62vh;background:radial-gradient(circle,rgba(123,92,255,.22),transparent 65%)}
+.g3{width:460px;height:460px;left:-200px;top:120vh;background:radial-gradient(circle,rgba(63,210,255,.14),transparent 65%)}
+.tex{position:absolute;left:-10%;top:-10%;width:120%;height:120%;background-size:1400px 1000px;background-repeat:repeat;opacity:.55;will-change:transform}
+.t1{animation:drift1 38s ease-in-out infinite alternate}
+.t2{opacity:.35;transform:scaleX(-1);animation:drift2 46s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate3d(-60px,-40px,0)}}
+@keyframes drift2{to{transform:scaleX(-1) translate3d(-70px,50px,0)}}
+.lit{position:absolute;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(closest-side,rgba(40,140,255,.32),transparent);mix-blend-mode:screen;will-change:transform}
+.l1{left:-10vmax;top:-15vmax;animation:lit1 30s ease-in-out infinite alternate}
+.l2{right:-20vmax;bottom:-20vmax;animation:lit2 36s ease-in-out infinite alternate}
+@keyframes lit1{to{transform:translate3d(35vw,40vh,0)}}
+@keyframes lit2{to{transform:translate3d(-40vw,-35vh,0)}}
+.grain{position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
 
-.car{position:relative}
-.trk{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:6px 2px 10px;overscroll-behavior-x:contain}
-.trk::-webkit-scrollbar{display:none}
-.sv-trk>.sv{flex:0 0 min(300px,80%);scroll-snap-align:start;opacity:1;transform:none}
-.nfc .sl{flex:0 0 clamp(150px,42vw,205px);scroll-snap-align:center;display:flex;flex-direction:column;gap:8px;align-items:center}
-.nfc .sl.real{flex-basis:clamp(240px,70vw,330px)}
-.nfc .shot{display:block;width:100%;padding:0;border:0;background:none;border-radius:16px;overflow:hidden;cursor:zoom-in;box-shadow:0 14px 32px rgba(0,0,0,.5);transition:transform .25s}
-.nfc .shot:hover{transform:translateY(-4px)}
-.nfc .sl img{display:block;width:100%;height:auto}
-.nfc .sl b{font:600 12px var(--fd);letter-spacing:.06em;text-transform:uppercase;color:var(--ice);text-align:center}
-.cb{position:absolute;top:calc(50% - 22px);z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:rgba(8,13,26,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:400 26px/1 var(--fd);cursor:pointer;display:grid;place-items:center;padding-bottom:3px}
-.cb.pv{left:-16px}.cb.nx{right:-16px}.cb:hover{background:#0072FF}
-.dts{display:flex;justify-content:center;gap:7px;margin-top:6px}
-.dts i{width:7px;height:7px;border-radius:50%;background:rgba(160,190,240,.3);transition:.25s;cursor:pointer}
-.dts i.on{width:22px;border-radius:6px;background:#3D9BFF}
-@media(max-width:560px){.cb{display:none}}
-@media(prefers-reduced-motion:reduce){.trk{scroll-behavior:auto}}
+main{position:relative;z-index:1;padding:max(22px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+.col{max-width:480px;margin:0 auto}
+
+/* topo: anel neon + esfera de vidro */
+.hero{display:grid;justify-items:center;text-align:center;padding-top:8px}
+.ringw{position:relative;width:min(270px,70vw);aspect-ratio:1;display:grid;place-items:center;margin-top:6px}
+.ringw::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 55%,rgba(61,155,255,0) 55%,#3d8bff 78%,#cfe3ff 90%,transparent 100%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));animation:rot 7s linear infinite;filter:drop-shadow(0 0 10px rgba(61,155,255,.9))}
+.ringw::after{content:"";position:absolute;inset:14px;border-radius:50%;border:1px solid rgba(80,140,255,.25);background:radial-gradient(circle at 50% 38%,#0b1a3a 0%,#060d1f 45%,#02040a 78%);box-shadow:0 0 60px rgba(0,114,255,.35),inset 0 0 50px rgba(0,114,255,.22),inset 0 -24px 40px rgba(0,0,0,.6),inset 0 18px 30px rgba(120,170,255,.08)}
+.ringw img{z-index:1}
+@keyframes rot{to{transform:rotate(360deg)}}
+.ringw img{position:relative;width:64%;height:auto;animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);filter:drop-shadow(0 0 14px rgba(10,108,255,.45))}50%{transform:scale(1.045);filter:drop-shadow(0 0 30px rgba(63,210,255,.85))}}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.hero .tx{position:relative;display:grid;justify-items:center}
+.hero .tx::before,.hd::before,.under::before,footer::before{content:"";position:absolute;inset:-18px 0;z-index:-1;border-radius:40px;background:radial-gradient(closest-side,rgba(2,4,10,.82),rgba(2,4,10,.55) 70%,transparent);pointer-events:none}
+.hd,.under{position:relative;z-index:0}
+.hero .tx,footer{z-index:0}
+.sub,.hd p,.under p,footer small,.app{text-shadow:0 0 6px #02040a,0 1px 3px #02040a}
+h1{margin:14px 0 4px;font:800 clamp(22px,6.4vw,30px)/1.1 var(--fd);letter-spacing:-.01em;text-wrap:balance}
+.sub{margin:0;color:var(--mut);font-size:15px;max-width:40ch}
+.loc{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:7px 14px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-size:13px;color:#cfe0ff;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.loc svg{width:15px;height:15px;stroke:var(--cy);filter:drop-shadow(0 0 4px var(--cy))}
+
+/* painel de vidro */
+.glass{position:relative;border-radius:24px;background:linear-gradient(160deg,rgba(40,70,130,.38),rgba(10,18,36,.55));border:1px solid var(--line);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 20px 50px rgba(0,0,0,.45)}
+
+/* Google em destaque */
+.rev{display:block;margin-top:18px;padding:20px;text-decoration:none;overflow:hidden;transition:transform .3s var(--ease),box-shadow .3s}
+.rev::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--a),#4285f4,#34a853,#fbbc05,#ea4335,#4285f4);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:spin 6s linear infinite;opacity:.85}
+.rev::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.12),transparent);transform:skewX(-18deg);animation:sheen 5s ease-in-out infinite}
+@keyframes sheen{0%,60%{left:-60%}100%{left:130%}}
+.rev:hover{transform:translateY(-3px);box-shadow:0 26px 60px rgba(10,108,255,.35)}
+.rv{display:flex;align-items:center;gap:16px}
+.gtile{flex:none;width:60px;height:60px;border-radius:18px;background:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.4),0 0 0 4px rgba(255,255,255,.06)}
+.gtile svg{width:34px;height:34px}
+.rev b{display:block;font:800 19px/1.15 var(--fd)}
+.stars{display:flex;gap:3px;margin-top:6px}
+.stars svg{width:18px;height:18px;fill:#fbbc05;filter:drop-shadow(0 0 6px rgba(251,188,5,.5));animation:pop .5s var(--ease) both}
+.stars svg:nth-child(2){animation-delay:.08s}.stars svg:nth-child(3){animation-delay:.16s}.stars svg:nth-child(4){animation-delay:.24s}.stars svg:nth-child(5){animation-delay:.32s}
+@keyframes pop{from{transform:scale(0)}}
+.rev p{margin:12px 0 0;color:#c4d3ea;font-size:14px}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;min-height:48px;border-radius:14px;background:linear-gradient(135deg,#1a73e8,#0a6cff 60%,#3d8bff);font:700 15px var(--fd);color:#fff;box-shadow:0 10px 26px rgba(10,108,255,.45),inset 0 1px 0 rgba(255,255,255,.3)}
+
+/* ícones de app (WhatsApp, Instagram, Site, E-mail) */
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.app{display:grid;justify-items:center;gap:8px;text-decoration:none;font-size:12.5px;color:#cfe0ff}
+.tile{width:100%;max-width:74px;aspect-ratio:1;border-radius:22px;display:grid;place-items:center;position:relative;
+ background:radial-gradient(90% 70% at 50% 110%,rgba(63,210,255,.5),transparent 60%),linear-gradient(160deg,#16244a,#070d1d);
+ border:1px solid rgba(120,170,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),inset 0 -10px 24px rgba(10,108,255,.35),0 10px 24px rgba(0,0,0,.5),0 0 22px rgba(10,108,255,.25);transition:transform .25s var(--ease),box-shadow .25s}
+.tile svg{width:44%;height:44%}
+.app:hover .tile{transform:translateY(-4px);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),inset 0 -10px 24px rgba(10,108,255,.5),0 14px 30px rgba(0,0,0,.5),0 0 34px rgba(63,210,255,.45)}
+.tile.wa{background:radial-gradient(90% 70% at 50% 110%,rgba(37,211,102,.45),transparent 60%),linear-gradient(160deg,#16244a,#070d1d)}
+.ic-st{fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* Pix */
+.pix{margin-top:18px;padding:16px;display:flex;align-items:center;gap:14px}
+.pix .tile{width:52px;flex:none;border-radius:16px}
+.pix .tile svg{fill:#32bcad;width:50%;height:50%}
+.pix .t{flex:1}
+.pix b{display:block;font:700 15px var(--fd)}
+.pix code{font:600 15px var(--fb);color:#dbe7ff;white-space:nowrap;user-select:all}
+.copy{flex:none;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid rgba(63,210,255,.4);background:rgba(63,210,255,.1);font:700 13.5px var(--fd);cursor:pointer;transition:.2s}
+.copy:hover{background:rgba(63,210,255,.2)}
+.copy.ok{background:#0a6cff;border-color:#0a6cff}
+
+/* seções em camadas */
+.sec{margin-top:54px}
+.hd{display:flex;align-items:end;justify-content:space-between;gap:12px;max-width:480px;margin:0 auto 6px}
+h2{margin:0;font:800 clamp(22px,6vw,28px)/1.08 var(--fd);letter-spacing:-.01em}
+h1 em,h2 em{font-style:normal;background:linear-gradient(90deg,#3d8bff,#3fd2ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hd p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.nav{display:flex;gap:8px;flex:none}
+.nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--glass);cursor:pointer;display:grid;place-items:center;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.nav button:hover{border-color:var(--cy);box-shadow:0 0 16px rgba(63,210,255,.35)}
+.nav svg{width:18px;height:18px}
+.lay{opacity:0;transform:translateY(46px) scale(.96);filter:blur(6px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
+.lay.on{opacity:1;transform:none;filter:none}
+
+/* carrossel curvo */
+.stage{position:relative;max-width:1180px;margin:0 auto}
+.track{position:relative;overflow:hidden;padding:26px 0 30px;perspective:1100px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.track.drag{cursor:grabbing}
+.strip{display:flex;width:max-content;will-change:transform}
+.slot{flex:0 0 var(--cw);display:flex;justify-content:center}
+.track img{-webkit-user-drag:none;pointer-events:none}
+.card{--d:0;width:calc(var(--cw) - 14px);border:0;padding:0;background:none;cursor:pointer;text-align:left;transform-style:preserve-3d;will-change:transform}
+.svc{--cw:min(210px,54vw)}
+.pf{--cw:min(190px,50vw)}
+.pf.wide{--cw:min(300px,74vw)}
+.fr{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:#0a1226;border:1px solid rgba(120,170,255,.22);box-shadow:0 24px 50px rgba(0,0,0,.55)}
+.wide .fr{aspect-ratio:16/11}
+.fr .bl{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;filter:blur(18px) brightness(.55);transform:scale(1.05)}
+.fr .fg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.fr::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,rgba(255,255,255,.1),transparent 30%,transparent 60%,rgba(2,4,10,.75));pointer-events:none}
+.pill{position:absolute;left:10px;right:10px;bottom:10px;z-index:1;padding:10px 12px;border-radius:14px;background:rgba(12,20,40,.55);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.pill b{display:block;font:700 14.5px/1.2 var(--fd)}
+.pill small{display:block;color:#b8c7de;font-size:12.5px;margin-top:2px}
+.card.mid .fr{border-color:rgba(63,210,255,.6);box-shadow:0 28px 60px rgba(0,0,0,.6),0 0 40px rgba(10,108,255,.45)}
+.badge{position:absolute;top:10px;right:10px;z-index:1;padding:4px 9px;border-radius:999px;background:#0a6cff;font:700 12px var(--fd);box-shadow:0 0 14px rgba(10,108,255,.7)}
+.under{max-width:480px;margin:0 auto;text-align:center;min-height:44px}
+.under p{margin:0;color:#c4d3ea;font-size:14.5px;transition:opacity .25s}
+.go{display:inline-flex;align-items:center;gap:6px;margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(63,210,255,.45);background:rgba(10,108,255,.14);font:700 14px var(--fd);cursor:pointer;text-decoration:none}
+.go:hover{background:rgba(10,108,255,.28);box-shadow:0 0 22px rgba(63,210,255,.35)}
+
+/* abas do portfólio */
+.tabs{display:flex;gap:6px;max-width:480px;margin:14px auto 0;padding:5px;border-radius:999px;background:var(--glass);border:1px solid var(--line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.tabs button{flex:1 1 auto;white-space:nowrap;padding:0 10px;min-height:42px;border:0;border-radius:999px;background:none;font:700 13px var(--fd);color:var(--mut);cursor:pointer;transition:.25s}
+.tabs button[aria-selected=true]{background:linear-gradient(135deg,#0a6cff,#3d8bff);color:#fff;box-shadow:0 6px 18px rgba(10,108,255,.45)}
+.phone .fr{border-radius:30px;border:6px solid #0d1322;outline:1px solid rgba(120,170,255,.3)}
+.phone .fr .fg{object-fit:cover;object-position:top}
+
+/* tela que cresce (detalhe do serviço / trabalho) */
+.sheet{position:fixed;inset:0;z-index:20;display:none;background:#040814;overflow:auto;overscroll-behavior:contain}
+.sheet.open{display:block}
+.sh-in{max-width:620px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 18px 40px;opacity:0;transform:translateY(16px);transition:opacity .4s .25s,transform .5s .25s var(--ease)}
+.sheet.show .sh-in{opacity:1;transform:none}
+.sh-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:8px 0}
+.x{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(12,20,40,.7);cursor:pointer;display:grid;place-items:center;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.x svg{width:18px;height:18px}
+.media{position:relative;border-radius:22px;overflow:hidden;background:#0a1226;border:1px solid var(--line)}
+.media.r45{aspect-ratio:4/5;max-height:62vh;margin:0 auto}
+.media video{display:block;width:100%;max-height:70vh;object-fit:contain;background:#000}
+.sh-in h3{margin:20px 0 4px;font:800 clamp(26px,7vw,34px)/1.06 var(--fd)}
+.sh-in .cat{color:var(--cy);font:600 14px var(--fb)}
+.sh-in .lead{color:#c4d3ea;margin:10px 0 0}
+.mods{display:grid;gap:10px;margin-top:18px}
+.mod{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:18px;background:var(--glass);border:1px solid var(--line)}
+.mod div{flex:1}
+.mod b{display:block;font:700 15px var(--fd)}
+.mod small{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
+.mod .pr{flex:none;font:800 15px var(--fd);color:#fff;white-space:nowrap;text-align:right}
+.mod .pr i{display:block;font:500 11.5px var(--fb);color:var(--mut);font-style:normal}
+.notes{margin:14px 0 0;padding-left:18px;color:var(--mut);font-size:13.5px}
+.wa-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:20px;min-height:54px;border-radius:16px;background:linear-gradient(135deg,#1ebe5d,#25d366);color:#04210f;font:800 16px var(--fd);text-decoration:none;box-shadow:0 12px 30px rgba(37,211,102,.35)}
+.wa-cta svg{width:22px;height:22px;fill:#04210f}
+.sec-cta{display:flex;align-items:center;justify-content:center;margin-top:10px;min-height:50px;border-radius:16px;border:1px solid rgba(63,210,255,.45);background:rgba(10,108,255,.14);font:700 15px var(--fd);text-decoration:none}
+.scroller{height:min(64vh,620px);width:min(300px,78vw);margin:0 auto;border-radius:36px;border:8px solid #0d1322;outline:1px solid rgba(120,170,255,.35);overflow:auto;scrollbar-width:none;box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 50px rgba(10,108,255,.3)}
+.scroller::-webkit-scrollbar{display:none}
+.gal{display:grid;gap:10px}
+.gal img{width:100%;border-radius:16px;border:1px solid var(--line)}
+
+/* rodapé */
+footer{position:relative;z-index:1;text-align:center;padding:60px 18px max(34px,env(safe-area-inset-bottom))}
+.pin{width:64px;height:64px;margin:0 auto 14px;filter:drop-shadow(0 0 8px #3fd2ff) drop-shadow(0 0 20px #0a6cff)}
+footer h2{max-width:20ch;margin:0 auto}
+footer .lg{width:150px;margin:22px auto 8px;opacity:.9}
+footer small{color:var(--g2)}
+
+/* abertura */
+.boot{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:#02040a;transition:opacity .6s,visibility .6s;animation:bootout .6s 1.9s forwards;pointer-events:none}
+@keyframes bootout{to{opacity:0;visibility:hidden}}
+.boot.out{opacity:0;visibility:hidden}
+.boot svg{width:min(220px,58vw);overflow:visible}
+.boot circle{fill:none;stroke:url(#bg1);stroke-width:3;stroke-dasharray:640;stroke-dashoffset:640;filter:drop-shadow(0 0 8px #3fd2ff);animation:draw 1.2s .1s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.boot img{position:absolute;width:min(120px,32vw);opacity:0;animation:fade .6s .7s forwards}
+@keyframes fade{to{opacity:1}}
+
+@media (min-width:900px){
+ main{padding-top:40px}
+ .svc{--cw:250px}.pf{--cw:230px}.pf.wide{--cw:340px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .lay{opacity:1;transform:none;filter:none}
+ .boot{display:none}
+}
 </style>
 </head>
 <body>
-<div class="bg grid"></div><div class="bg circuit"></div><div class="bg noise"></div><div class="bg vig"></div><div class="bg scan"></div>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".25" stop-color="#FA7E1E"/><stop offset=".5" stop-color="#D62976"/><stop offset=".75" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs></svg>
-<main class="hub">
-<header class="hh">
- <div class="ringw"><img src="logo.png" alt="HMA Soluções Digitais" width="290" height="123" fetchpriority="high"></div>
- <p class="kick">Hub comercial &middot; Barreiras - BA</p>
- <h1>Seu cliente procura.<br><em>Fazemos ele te encontrar.</em></h1>
- <p class="lead">Presença digital completa para o seu negócio: Google Meu Negócio, Cartão Digital Interativo, plaquinha NFC e site, tudo conectado ao seu WhatsApp.</p>
- <div class="cta"><a class="b1" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20saber%20mais." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Falar no WhatsApp</a><a class="b2" href="#solucoes">Ver soluções</a></div>
- <span class="pill"><i class="dot"></i>Atendendo Barreiras - BA e região</span>
-</header>
-<section class="stats rv" aria-label="Números da HMA">
- <div class="st3"><b><span>+</span>30</b><i>empresas atendidas</i></div>
- <div class="st3"><b>26</b><i>páginas no portfólio</i></div>
- <div class="st3"><b>1<span>–</span>5</b><i>dias para entregar</i></div>
-</section>
+<div class="boot" id="boot" aria-hidden="true"><svg viewBox="0 0 220 220"><defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fd2ff"/><stop offset=".6" stop-color="#0a6cff"/><stop offset="1" stop-color="#7b5cff"/></linearGradient></defs><circle cx="110" cy="110" r="100" transform="rotate(-90 110 110)"/></svg><img src="logo-hma.png" alt=""></div>
 
-<section class="sec rv" id="jornada">
- <p class="eb">Como o cliente chega até você</p>
- <h2>Do físico ao digital, sem perder nenhum cliente</h2>
- <p class="sd">Cada ponto de contato leva o cliente para o próximo passo: ver, avaliar, falar com você.</p>
- <div class="jr"><div><b>Procura no Google</b><span>Seu perfil aparece bem posicionado, com fotos e avaliações.</span></div><div><b>Encontra o seu negócio</b><span>Informações completas: horário, endereço, WhatsApp e rota.</span></div><div><b>Encosta o celular</b><span>A plaquinha NFC abre o Cartão Digital na hora, sem app.</span></div><div><b>Fala com você</b><span>Pedido ou agendamento direto no WhatsApp, e avaliação no Google.</span></div></div>
-</section>
+<div class="bg" aria-hidden="true"><div class="tex t1"></div><div class="tex t2"></div><div class="lit l1"></div><div class="lit l2"></div><div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div><div class="grain"></div></div>
 
-<section class="sec" id="solucoes">
- <p class="eb rv">Soluções</p>
- <h2 class="rv">O que a HMA faz pelo seu negócio</h2>
- <p class="sd rv">Serviços pensados para o comércio local: destacam a sua empresa dos concorrentes e trazem novos clientes.</p>
- <div class="car" data-auto="4200"><div class="trk sv-trk"><article class="sv rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><h3>Cartão Digital Interativo</h3><p>Página de links premium com fotos, vídeos, WhatsApp, avaliações no Google, localização e Pix. Tudo em um toque.</p><div class="pr"><b>R$ 100</b></div><a class="go2" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20o%20Cart%C3%A3o%20Digital%20Interativo." target="_blank" rel="noopener">Quero este <i>&rarr;</i></a></article><article class="sv rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 18h4"/><path d="M9.5 8.5a4 4 0 0 1 5 0M8 6.2a6.5 6.5 0 0 1 8 0"/></svg></span><h3>Display NFC + QR Code</h3><p>Plaquinha de acrílico personalizada. O cliente encosta o celular e a página abre. Sem bateria, sem app, funciona em qualquer celular com NFC.</p><div class="pr"><b>R$ 70</b></div><a class="go2" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20o%20Display%20NFC%20%2B%20QR%20Code." target="_blank" rel="noopener">Quero este <i>&rarr;</i></a></article><article class="sv rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></span><h3>Google Meu Negócio completo</h3><p>Criação e otimização do perfil, com fotos, descrição com as palavras-chave do seu ramo e categorias certas para aparecer mais.</p><div class="pr"><b>R$ 280</b></div><a class="go2" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20o%20Google%20Meu%20Neg%C3%B3cio%20completo." target="_blank" rel="noopener">Quero este <i>&rarr;</i></a></article><article class="sv rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><h3>Site completo</h3><p>Vitrine, blog ou outros modelos, personalizado para a sua marca, rápido e pronto para vender.</p><div class="pr"><b>Sob orçamento</b></div><a class="go2" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20um%20or%C3%A7amento%20de%20site%20completo." target="_blank" rel="noopener">Quero este <i>&rarr;</i></a></article><article class="sv rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H8l-4 4V5Z"/><path d="M8 9h8M8 12.5h5"/></svg></span><h3>Catálogo digital e WhatsApp</h3><p>Seus produtos e serviços organizados, com pedido direto no WhatsApp e cardápio ou catálogo digital.</p><div class="pr"><b>Sob orçamento</b></div><a class="go2" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20um%20or%C3%A7amento%20de%20cat%C3%A1logo%20digital." target="_blank" rel="noopener">Quero este <i>&rarr;</i></a></article><article class="sv rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.6 8 12 3Z"/></svg></span><h3>Identidade visual e artes</h3><p>Logo, cartões de visita (NFC e normal), folders, postagens e panfletos com design profissional.</p><div class="pr"><b>Sob orçamento</b></div><a class="go2" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20um%20or%C3%A7amento%20de%20identidade%20visual." target="_blank" rel="noopener">Quero este <i>&rarr;</i></a></article></div><button class="cb pv" type="button" aria-label="Anterior">&#8249;</button><button class="cb nx" type="button" aria-label="Próximo">&#8250;</button><div class="dts"></div></div>
- <p class="more2 rv">Também fazemos: Airbnb profissional, gestão de tráfego pago, audiovisual, cartões de visita, panfletos e displays de mesa e balcão.</p>
-</section>
+<main>
+ <div class="col">
+  <header class="hero">
+   <div class="ringw"><img src="logo.png" alt="HMA Soluções Digitais" width="290" height="120"></div>
+   <div class="tx">
+   <h1>Seu cliente procura,<br><em>fazemos ele te encontrar!</em></h1>
+   <p class="sub">Presença digital completa para o seu negócio: Gestão Google Business, Display NFC personalizado, HUB comercial interativo, sites e sistemas.</p>
+   <span class="loc"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>Barreiras-BA e região</span></div>
+  </header>
 
-<section class="sec" id="displays">
- <p class="eb rv">Displays NFC</p>
- <h2 class="rv">Encosta o celular, abre a página</h2>
- <p class="sd rv">Acrílico personalizado com a sua marca: avaliação no Google, página de links, Pix e Wi-Fi em um só lugar. Cada display é feito sob medida para o seu negócio.</p>
- <div class="car nfc rv" data-auto="3200"><div class="trk"><div class="sl real"><button class="shot" type="button" data-src="nfc/real.webp"><img src="nfc/real.webp" alt="Display NFC + QR Code HMA em acrílico" loading="lazy" width="420" height="534"></button><b>Display HMA</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p01.webp"><img src="nfc/p01.webp" alt="Plaquinha NFC China do Oeste" loading="lazy" width="236" height="348"></button><b>China do Oeste</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p02.webp"><img src="nfc/p02.webp" alt="Plaquinha NFC Academia SuperAção" loading="lazy" width="236" height="348"></button><b>Academia SuperAção</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p03.webp"><img src="nfc/p03.webp" alt="Plaquinha NFC Gelatos Gourmet" loading="lazy" width="236" height="348"></button><b>Gelatos Gourmet</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p04.webp"><img src="nfc/p04.webp" alt="Plaquinha NFC SOS Açaí" loading="lazy" width="236" height="348"></button><b>SOS Açaí</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p05.webp"><img src="nfc/p05.webp" alt="Plaquinha NFC Portela Car" loading="lazy" width="236" height="348"></button><b>Portela Car</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p06.webp"><img src="nfc/p06.webp" alt="Plaquinha NFC Barbearia do Cais" loading="lazy" width="236" height="348"></button><b>Barbearia do Cais</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p07.webp"><img src="nfc/p07.webp" alt="Plaquinha NFC Tabacaria do Cais" loading="lazy" width="236" height="348"></button><b>Tabacaria do Cais</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p08.webp"><img src="nfc/p08.webp" alt="Plaquinha NFC Neto Martelinho de Ouro" loading="lazy" width="236" height="348"></button><b>Neto Martelinho de Ouro</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p09.webp"><img src="nfc/p09.webp" alt="Plaquinha NFC Autolem Barreiras" loading="lazy" width="236" height="348"></button><b>Autolem Barreiras</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p10.webp"><img src="nfc/p10.webp" alt="Plaquinha NFC Henrique Motos" loading="lazy" width="236" height="348"></button><b>Henrique Motos</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p11.webp"><img src="nfc/p11.webp" alt="Plaquinha NFC Planeta Motos" loading="lazy" width="236" height="348"></button><b>Planeta Motos</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p12.webp"><img src="nfc/p12.webp" alt="Plaquinha NFC Daniel Barber" loading="lazy" width="236" height="348"></button><b>Daniel Barber</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p13.webp"><img src="nfc/p13.webp" alt="Plaquinha NFC Barbearia Jakson" loading="lazy" width="236" height="348"></button><b>Barbearia Jakson</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p14.webp"><img src="nfc/p14.webp" alt="Plaquinha NFC Barbearia Mattos" loading="lazy" width="236" height="348"></button><b>Barbearia Mattos</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p15.webp"><img src="nfc/p15.webp" alt="Plaquinha NFC Salão Mattos" loading="lazy" width="236" height="348"></button><b>Salão Mattos</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p16.webp"><img src="nfc/p16.webp" alt="Plaquinha NFC Barbearia Rotatória" loading="lazy" width="236" height="348"></button><b>Barbearia Rotatória</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p17.webp"><img src="nfc/p17.webp" alt="Plaquinha NFC Casa Pelegrini" loading="lazy" width="236" height="348"></button><b>Casa Pelegrini</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p18.webp"><img src="nfc/p18.webp" alt="Plaquinha NFC Mello Pelegrini" loading="lazy" width="236" height="348"></button><b>Mello Pelegrini</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p19.webp"><img src="nfc/p19.webp" alt="Plaquinha NFC Casa Triunfante" loading="lazy" width="236" height="348"></button><b>Casa Triunfante</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p20.webp"><img src="nfc/p20.webp" alt="Plaquinha NFC Bordados e Cia" loading="lazy" width="236" height="348"></button><b>Bordados e Cia</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p21.webp"><img src="nfc/p21.webp" alt="Plaquinha NFC Clube do Alicate" loading="lazy" width="236" height="348"></button><b>Clube do Alicate</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p22.webp"><img src="nfc/p22.webp" alt="Plaquinha NFC O Índio Barbearia" loading="lazy" width="236" height="348"></button><b>O Índio Barbearia</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p23.webp"><img src="nfc/p23.webp" alt="Plaquinha NFC Zhurka Modas" loading="lazy" width="236" height="348"></button><b>Zhurka Modas</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p24.webp"><img src="nfc/p24.webp" alt="Plaquinha NFC Spa Beauty" loading="lazy" width="236" height="348"></button><b>Spa Beauty</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p25.webp"><img src="nfc/p25.webp" alt="Plaquinha NFC Espaço Isy" loading="lazy" width="236" height="348"></button><b>Espaço Isy</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p26.webp"><img src="nfc/p26.webp" alt="Plaquinha NFC Espaço Luana Neves" loading="lazy" width="236" height="348"></button><b>Espaço Luana Neves</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p27.webp"><img src="nfc/p27.webp" alt="Plaquinha NFC Luna Baby Kids" loading="lazy" width="236" height="348"></button><b>Luna Baby Kids</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p28.webp"><img src="nfc/p28.webp" alt="Plaquinha NFC Malta" loading="lazy" width="236" height="348"></button><b>Malta</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p29.webp"><img src="nfc/p29.webp" alt="Plaquinha NFC Marmita da Delza" loading="lazy" width="236" height="348"></button><b>Marmita da Delza</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p30.webp"><img src="nfc/p30.webp" alt="Plaquinha NFC Marmitex Zete" loading="lazy" width="236" height="348"></button><b>Marmitex Zete</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p31.webp"><img src="nfc/p31.webp" alt="Plaquinha NFC Rodrigo Lanches" loading="lazy" width="236" height="348"></button><b>Rodrigo Lanches</b></div><div class="sl"><button class="shot" type="button" data-src="nfc/p32.webp"><img src="nfc/p32.webp" alt="Plaquinha NFC The Fat Burger" loading="lazy" width="236" height="348"></button><b>The Fat Burger</b></div></div><button class="cb pv" type="button" aria-label="Anterior">&#8249;</button><button class="cb nx" type="button" aria-label="Próximo">&#8250;</button><div class="dts"></div></div>
- <p class="more2 rv">+30 modelos já entregues. O seu pode ter as suas cores, logo e os links que você quiser.</p>
- <div class="cta" style="margin-top:14px"><a class="b1" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20um%20Display%20NFC%20%2B%20QR%20Code." target="_blank" rel="noopener">Quero o meu display</a></div>
-</section>
+  <nav class="apps lay" aria-label="Contatos">
+   <a class="app" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20de%20links%20da%20HMA." target="_blank" rel="noopener"><span class="tile wa"><svg viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>WhatsApp</a>
+   <a class="app" href="https://www.instagram.com/digital.hma" target="_blank" rel="noopener"><span class="tile"><svg viewBox="0 0 24 24"><defs><radialGradient id="igg" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".1" stop-color="#fdf497"/><stop offset=".5" stop-color="#fd5949"/><stop offset=".68" stop-color="#d6249f"/><stop offset="1" stop-color="#285AEB"/></radialGradient></defs><path fill="url(#igg)" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span>Instagram</a>
+   <a class="app" href="https://hma.bolt.host" target="_blank" rel="noopener"><span class="tile"><svg viewBox="0 0 24 24" class="ic-st"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3Z"/></svg></span>Nosso site</a>
+   <a class="app" href="mailto:hmasolucoesdigitais@gmail.com" title="hmasolucoesdigitais@gmail.com"><span class="tile"><svg viewBox="0 0 24 24"><path fill="#EA4335" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></span>E-mail</a>
+  </nav>
 
-<section class="sec" id="pacotes">
- <p class="eb rv">Pacotes</p>
- <h2 class="rv">Combine e economize no Pix</h2>
- <p class="sd rv">Nossos carros-chefe: tudo o que o seu negócio precisa para ser encontrado, lembrado e avaliado.</p>
- <div class="pk">
-  <article class="pkc top rv"><span class="tagp">Mais completo</span><h3>Presença Completa</h3><ul><li><b>Google Meu Negócio completo</b><span>R$ 280</span></li><li><b>Display NFC + QR Code</b><span>R$ 70</span></li><li><b>Cartão Digital Interativo</b><span>R$ 100</span></li></ul><div class="tot"><small>Soma dos serviços: <s>R$ 450</s></small><strong>R$ 405 <em>no Pix ou dinheiro</em></strong></div><a class="go2" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20o%20pacote%20Presen%C3%A7a%20Completa%20%28Google%20%2B%20Display%20NFC%20%2B%20Cart%C3%A3o%20Digital%29." target="_blank" rel="noopener">Quero este pacote <i>&rarr;</i></a></article>
-  <article class="pkc rv"><h3>Plaquinha + Página</h3><ul><li><b>Display NFC + QR Code</b><span>R$ 70</span></li><li><b>Cartão Digital Interativo</b><span>R$ 100</span></li></ul><div class="tot"><small>Soma dos serviços: <s>R$ 170</s></small><strong>R$ 153 <em>no Pix ou dinheiro</em></strong></div><a class="go2" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20o%20pacote%20Plaquinha%20%2B%20P%C3%A1gina%20%28Display%20NFC%20%2B%20Cart%C3%A3o%20Digital%29." target="_blank" rel="noopener">Quero este pacote <i>&rarr;</i></a></article>
+  <a class="glass rev lay" href="https://g.page/r/Ca0OeUstqborEAI/review" target="_blank" rel="noopener">
+   <div class="rv">
+    <span class="gtile"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg></span>
+    <div><b>Avalie a HMA no Google</b><span class="stars" aria-label="5 estrelas"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z"/></svg></span></div>
+   </div>
+   <p>Leva menos de um minuto e ajuda outras empresas da região a encontrar a gente.</p>
+   <span class="cta">Deixar minha avaliação <svg width="18" height="18" viewBox="0 0 24 24" class="ic-st"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a>
+
+
+  <section class="glass pix lay" aria-label="Chave Pix">
+   <span class="tile"><svg viewBox="0 0 24 24"><path d="M5.283 18.36a3.505 3.505 0 0 0 2.493-1.032l3.6-3.6a.684.684 0 0 1 .946 0l3.613 3.613a3.504 3.504 0 0 0 2.493 1.032h.71l-4.56 4.56a3.647 3.647 0 0 1-5.156 0L4.85 18.36ZM18.428 5.627a3.505 3.505 0 0 0-2.493 1.032l-3.613 3.614a.67.67 0 0 1-.946 0l-3.6-3.6A3.505 3.505 0 0 0 5.283 5.64h-.434l4.573-4.572a3.646 3.646 0 0 1 5.156 0l4.559 4.559ZM1.068 9.422 3.79 6.699h1.492a2.483 2.483 0 0 1 1.744.722l3.6 3.6a1.73 1.73 0 0 0 2.443 0l3.614-3.613a2.482 2.482 0 0 1 1.744-.723h1.767l2.737 2.737a3.646 3.646 0 0 1 0 5.156l-2.736 2.736h-1.768a2.482 2.482 0 0 1-1.744-.722l-3.613-3.613a1.77 1.77 0 0 0-2.444 0l-3.6 3.6a2.483 2.483 0 0 1-1.744.722H3.791l-2.723-2.723a3.646 3.646 0 0 1 0-5.156"/></svg></span>
+   <div class="t"><b>Chave Pix</b><code>+55 77 99973-5965</code></div>
+  </section>
  </div>
-</section>
 
-<section class="sec" id="como">
- <p class="eb rv">Como funciona</p>
- <h2 class="rv">Simples, rápido e com a sua aprovação</h2>
- <div class="jr rv"><div><b>Conversa</b><span>Você conta sobre o negócio e escolhe os serviços pelo WhatsApp.</span></div><div><b>Material</b><span>Enviamos a lista do que precisamos: logo, fotos, textos e links.</span></div><div><b>Criação</b><span>Montamos tudo em 1 a 5 dias e mostramos antes de publicar.</span></div><div><b>Entrega</b><span>Ajustes até ficar certo. Você paga 50% para começar e o restante na entrega.</span></div></div>
-</section>
+ <section class="sec lay" id="servicos" aria-labelledby="h-s">
+  <div class="hd"><div><h2 id="h-s">Tudo para sua empresa <em>vender mais.</em></h2><p>Arraste ou use as setas. Toque num serviço para ver os detalhes.</p></div>
+   <div class="nav"><button type="button" data-n="svcT" data-d="-1" aria-label="Anterior"><svg viewBox="0 0 24 24" class="ic-st"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" data-n="svcT" data-d="1" aria-label="Próximo"><svg viewBox="0 0 24 24" class="ic-st"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+  <div class="stage"><div class="track svc" id="svcT" tabindex="0" aria-label="Serviços"></div></div>
+  <div class="under" aria-live="polite"><p id="svcD"></p></div>
+ </section>
 
-<section class="sec" id="portfolio">
- <p class="eb rv">Portfólio</p>
- <h2 class="rv">Veja na prática</h2>
- <p class="sd rv">Páginas, plaquinhas e sites que já estão no ar. Deslize e toque para abrir.</p>
- <div class="pfw rv">
-  <p class="sub">Plaquinhas NFC criadas pela HMA · toque para ampliar</p>
-  <button class="shot" type="button" data-src="portfolio-1.jpg"><img src="portfolio-1.jpg" alt="Plaquinhas NFC da HMA, grade 1" loading="lazy"></button>
-  <button class="shot" type="button" data-src="portfolio-2.jpg"><img src="portfolio-2.jpg" alt="Plaquinhas NFC da HMA, grade 2" loading="lazy"></button>
-  <p class="sub">Sites criados pela HMA</p>
-  <div class="one"><div class="item" style="width:100%"><div class="ph"><iframe src="https://luananeves.bolt.host" title="Prévia: Espaço Terapêutico Luana Neves" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://luananeves.bolt.host" target="_blank" rel="noopener" aria-label="Abrir Espaço Terapêutico Luana Neves"></a></div><a class="opn" href="https://luananeves.bolt.host" target="_blank" rel="noopener">Abrir site da Luana Neves</a></div></div>
-    <div class="one"><div class="item" style="width:100%"><div class="ph"><div class="dvc"><span class="ar a1"></span><span class="ar a2"></span><span class="ar a3"></span><p class="dk">Sabor · Saúde · Afeto</p><p class="dn">Divina</p><p class="ds">Personal Chef</p><p class="dl">Florianópolis · Santo Amaro<br>Serra Catarinense</p></div><a href="https://divinatemperar.com.br" target="_blank" rel="noopener" aria-label="Abrir site da Divina Personal Chef"></a></div><a class="opn" href="https://divinatemperar.com.br" target="_blank" rel="noopener">Site + agendamento automatizado</a></div></div>
-  <p class="sub">Algumas páginas de links · deslize para ver</p>
-  <div class="rail"><div class="item"><div class="ph"><iframe src="https://hmasolucoesdigitais.github.io/fernandabruno/" title="Prévia: Dra. Fernanda Bruno" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoesdigitais.github.io/fernandabruno/" target="_blank" rel="noopener" aria-label="Abrir Dra. Fernanda Bruno"></a></div><span>Dra. Fernanda Bruno</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/luahs-barreiras/" title="Prévia: Luah’s Semijoias" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/luahs-barreiras/" target="_blank" rel="noopener" aria-label="Abrir Luah’s Semijoias"></a></div><span>Luah’s Semijoias</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/china-do-oeste/" title="Prévia: China do Oeste" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/china-do-oeste/" target="_blank" rel="noopener" aria-label="Abrir China do Oeste"></a></div><span>China do Oeste</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/tapiocaria-links/" title="Prévia: Tapiocaria da Paizinha" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/tapiocaria-links/" target="_blank" rel="noopener" aria-label="Abrir Tapiocaria da Paizinha"></a></div><span>Tapiocaria da Paizinha</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/mercatto-delicia/" title="Prévia: Mercatto Delícia" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/mercatto-delicia/" target="_blank" rel="noopener" aria-label="Abrir Mercatto Delícia"></a></div><span>Mercatto Delícia</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/multi-tech/" title="Prévia: Multi-Tech" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/multi-tech/" target="_blank" rel="noopener" aria-label="Abrir Multi-Tech"></a></div><span>Multi-Tech</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/gelatos-gourmet/" title="Prévia: Gelatos Gourmet" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/gelatos-gourmet/" target="_blank" rel="noopener" aria-label="Abrir Gelatos Gourmet"></a></div><span>Gelatos Gourmet</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/academia-superacao/" title="Prévia: Academia Superação" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/academia-superacao/" target="_blank" rel="noopener" aria-label="Abrir Academia Superação"></a></div><span>Academia Superação</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/portela-car/" title="Prévia: Portela Car" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/portela-car/" target="_blank" rel="noopener" aria-label="Abrir Portela Car"></a></div><span>Portela Car</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/barbearia-do-cais/" title="Prévia: Barbearia do Cais" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/barbearia-do-cais/" target="_blank" rel="noopener" aria-label="Abrir Barbearia do Cais"></a></div><span>Barbearia do Cais</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoesdigitais.github.io/oticareisbarreiras/" title="Prévia: Óticas Reis" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoesdigitais.github.io/oticareisbarreiras/" target="_blank" rel="noopener" aria-label="Abrir Óticas Reis"></a></div><span>Óticas Reis</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoesdigitais.github.io/institutovisaosolidaria/" title="Prévia: Instituto Visão Solidária" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoesdigitais.github.io/institutovisaosolidaria/" target="_blank" rel="noopener" aria-label="Abrir Instituto Visão Solidária"></a></div><span>Instituto Visão Solidária</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/ka-conceito/" title="Prévia: K.A. Conceito" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/ka-conceito/" target="_blank" rel="noopener" aria-label="Abrir K.A. Conceito"></a></div><span>K.A. Conceito</span></div>
-<div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/temakeria-doeste/" title="Prévia: Temakeria D'Oeste" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/temakeria-doeste/" target="_blank" rel="noopener" aria-label="Abrir Temakeria D'Oeste"></a></div><span>Temakeria D'Oeste</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/divina-personal-chef/" title="Prévia: Divina Personal Chef" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/divina-personal-chef/" target="_blank" rel="noopener" aria-label="Abrir Divina Personal Chef"></a></div><span>Divina Personal Chef</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/luz-do-sol-pop/" title="Prévia: Luz do Sol Pop" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/luz-do-sol-pop/" target="_blank" rel="noopener" aria-label="Abrir Luz do Sol Pop"></a></div><span>Luz do Sol Pop</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/barbearia-avenida-01-icaro/" title="Prévia: Barbearia Avenida 01" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/barbearia-avenida-01-icaro/" target="_blank" rel="noopener" aria-label="Abrir Barbearia Avenida 01"></a></div><span>Barbearia Avenida 01</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/barbearia-avenida-01-icaro-2/" title="Prévia: Barbearia Avenida 01" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/barbearia-avenida-01-icaro-2/" target="_blank" rel="noopener" aria-label="Abrir Barbearia Avenida 01"></a></div><span>Barbearia Avenida 01</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/barbearia-rotatoria-jadson/" title="Prévia: Barbearia Rotatória (Jadson)" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/barbearia-rotatoria-jadson/" target="_blank" rel="noopener" aria-label="Abrir Barbearia Rotatória (Jadson)"></a></div><span>Barbearia Rotatória (Jadson)</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/barbearia-rotatoria-lucas/" title="Prévia: Barbearia Rotatória (Lucas)" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/barbearia-rotatoria-lucas/" target="_blank" rel="noopener" aria-label="Abrir Barbearia Rotatória (Lucas)"></a></div><span>Barbearia Rotatória (Lucas)</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/barbearia-avenida-gil/" title="Prévia: Barbearia Avenida (Gil)" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/barbearia-avenida-gil/" target="_blank" rel="noopener" aria-label="Abrir Barbearia Avenida (Gil)"></a></div><span>Barbearia Avenida (Gil)</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/barbearia-avenida-thiago/" title="Prévia: Barbearia Avenida (Thiago)" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/barbearia-avenida-thiago/" target="_blank" rel="noopener" aria-label="Abrir Barbearia Avenida (Thiago)"></a></div><span>Barbearia Avenida (Thiago)</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/atacadopeixoto/" title="Prévia: Atacado Peixoto" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/atacadopeixoto/" target="_blank" rel="noopener" aria-label="Abrir Atacado Peixoto"></a></div><span>Atacado Peixoto</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/luzdosol/" title="Prévia: Luz do Sol Cosméticos" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/luzdosol/" target="_blank" rel="noopener" aria-label="Abrir Luz do Sol Cosméticos"></a></div><span>Luz do Sol Cosméticos</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/studiofemmebelli/" title="Prévia: Studio Femme Belli" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/studiofemmebelli/" target="_blank" rel="noopener" aria-label="Abrir Studio Femme Belli"></a></div><span>Studio Femme Belli</span></div><div class="item"><div class="ph"><iframe src="https://hmasolucoes.github.io/superavit/" title="Prévia: Superavit Contabilidade" loading="lazy" tabindex="-1" referrerpolicy="no-referrer"></iframe><a href="https://hmasolucoes.github.io/superavit/" target="_blank" rel="noopener" aria-label="Abrir Superavit Contabilidade"></a></div><span>Superavit Contabilidade</span></div></div>
-</div>
-</section>
-
-<section class="sec" id="faq">
- <p class="eb rv">Dúvidas</p>
- <h2 class="rv">Perguntas frequentes</h2>
- <div class="fqs rv"><details class="fq"><summary>Como contratar?<i>+</i></summary><p>Chame a gente no WhatsApp, conte sobre o seu negócio e escolha os serviços. Nós explicamos tudo, enviamos o que precisamos receber e começamos.</p></details><details class="fq"><summary>Quanto custa?<i>+</i></summary><p>Cartão Digital Interativo R$ 100, Display NFC + QR Code R$ 70 e Google Meu Negócio completo R$ 280. Site, catálogo e identidade visual são sob orçamento, conforme o que o seu negócio precisa.</p></details><details class="fq"><summary>Como é o pagamento?<i>+</i></summary><p>Você paga 50% antes de começarmos e o restante na entrega. Aceitamos Pix, dinheiro, cartão de débito e crédito (em até 8x, com os juros da maquininha). Nos pacotes pagos no Pix ou em dinheiro, há 10% de desconto.</p></details><details class="fq"><summary>Qual é o prazo?<i>+</i></summary><p>Em geral de 1 a 5 dias, conforme o serviço e a rapidez com que recebemos o seu material (logo, fotos, textos).</p></details><details class="fq"><summary>Posso pedir ajustes?<i>+</i></summary><p>Sim. Mostramos o material antes da entrega final e fazemos os ajustes até ficar do jeito que você quer.</p></details><details class="fq"><summary>O display NFC precisa de bateria ou aplicativo?<i>+</i></summary><p>Não. Ele é passivo (sem bateria, sem carregar, sem app) e funciona em qualquer celular com NFC. Também vem com QR Code para os aparelhos sem NFC.</p></details><details class="fq"><summary>Vocês atendem fora de Barreiras?<i>+</i></summary><p>Atendemos Barreiras e região, com custo de deslocamento fora da cidade. Os serviços digitais podem ser feitos à distância.</p></details></div>
-</section>
-
-<section class="fin rv" id="contato">
- <h2>Sua empresa pronta para ser encontrada</h2>
- <p>Chame a gente agora e receba uma proposta para o seu negócio, sem compromisso.</p>
- <div class="cta"><a class="b1" href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20uma%20proposta%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Pedir minha proposta</a></div>
- <div class="ctr">
-  <a href="https://www.instagram.com/digital.hma" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="url(#igg)" d="M7.5 1h9A6.5 6.5 0 0 1 23 7.5v9a6.5 6.5 0 0 1-6.5 6.5h-9A6.5 6.5 0 0 1 1 16.5v-9A6.5 6.5 0 0 1 7.5 1Zm0 2A4.5 4.5 0 0 0 3 7.5v9A4.5 4.5 0 0 0 7.5 21h9a4.5 4.5 0 0 0 4.5-4.5v-9A4.5 4.5 0 0 0 16.5 3h-9ZM12 6.9a5.1 5.1 0 1 1 0 10.2 5.1 5.1 0 0 1 0-10.2Zm0 2a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Zm5.3-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></svg> @digital.hma</a>
-  <a href="https://g.page/r/Ca0OeUstqborEAI/review" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg> Avalie no Google</a>
-  <a href="https://hma.bolt.host" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#CFE3FF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg> Nosso site</a>
- </div>
- <section class="card pix pixb" aria-labelledby="pxt"><div class="in"><div class="row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5.283 18.36a3.505 3.505 0 0 0 2.493-1.032l3.6-3.6a.684.684 0 0 1 .946 0l3.613 3.613a3.504 3.504 0 0 0 2.493 1.032h.71l-4.56 4.56a3.647 3.647 0 0 1-5.156 0L4.85 18.36ZM18.428 5.627a3.505 3.505 0 0 0-2.493 1.032l-3.613 3.614a.67.67 0 0 1-.946 0l-3.6-3.6A3.505 3.505 0 0 0 5.283 5.64h-.434l4.573-4.572a3.646 3.646 0 0 1 5.156 0l4.559 4.559ZM1.068 9.422 3.79 6.699h1.492a2.483 2.483 0 0 1 1.744.722l3.6 3.6a1.73 1.73 0 0 0 2.443 0l3.614-3.613a2.482 2.482 0 0 1 1.744-.723h1.767l2.737 2.737a3.646 3.646 0 0 1 0 5.156l-2.736 2.736h-1.768a2.482 2.482 0 0 1-1.744-.722l-3.613-3.613a1.77 1.77 0 0 0-2.444 0l-3.6 3.6a2.483 2.483 0 0 1-1.744.722H3.791l-2.723-2.723a3.646 3.646 0 0 1 0-5.156"/></svg></span><div class="t"><b id="pxt">Chave PIX</b><span>Pagamento via Pix · chave telefone</span></div></div><div class="key" id="key">+5577999735965</div><button class="btn" type="button" id="copy">Copiar chave Pix</button><p class="st" id="st" role="status" aria-live="polite"></p></div></section>
-</section>
-
-<footer class="foot"><b>Seu cliente procura. Fazemos ele te encontrar. 🎯</b>&copy; HMA Soluções Digitais &middot; Barreiras - BA &middot; WhatsApp (77) 99973-5965</footer>
-<div class="lb" id="lb" hidden><img id="lbi" alt=""></div>
+ <section class="sec lay" id="portfolio" aria-labelledby="h-p">
+  <div class="hd"><div><h2 id="h-p">Trabalhos <em>reais.</em></h2><p id="pfInfo">Empresas da região que já atendemos.</p></div>
+   <div class="nav"><button type="button" data-n="pfT" data-d="-1" aria-label="Anterior"><svg viewBox="0 0 24 24" class="ic-st"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" data-n="pfT" data-d="1" aria-label="Próximo"><svg viewBox="0 0 24 24" class="ic-st"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+  <div class="tabs" role="tablist"><button role="tab" data-t="hub" aria-selected="true">Páginas de links</button><button role="tab" data-t="sites" aria-selected="false">Sites</button><button role="tab" data-t="nfc" aria-selected="false">Displays NFC</button></div>
+  <div class="stage"><div class="track pf" id="pfT" tabindex="0" aria-label="Portfólio"></div></div>
+  <div class="under"><p id="pfD"></p></div>
+ </section>
 </main>
-<div class="fab"><a href="https://wa.me/5577999735965?text=Ol%C3%A1%21%20Vim%20pelo%20hub%20da%20HMA%20e%20quero%20saber%20mais." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Falar no WhatsApp</a></div>
-<script>
-(function(){
-  var b=document.getElementById('copy'),k=document.getElementById('key'),s=document.getElementById('st');
-  function sel(){var r=document.createRange();r.selectNodeContents(k);var g=window.getSelection();g.removeAllRanges();g.addRange(r)}
-  b.addEventListener('click',function(){
-    var t=k.textContent.trim();
-    if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(t).then(function(){s.textContent='Chave copiada!'}).catch(function(){sel();s.textContent='Não foi possível copiar. A chave está selecionada, copie manualmente.'});
-    }else{sel();s.textContent='A chave está selecionada, copie manualmente.'}
-  });
-})();
 
-(function(){var lb=document.getElementById('lb'),im=document.getElementById('lbi');
-  document.querySelectorAll('.shot').forEach(function(b){b.addEventListener('click',function(){im.src=b.getAttribute('data-src');lb.hidden=false})});
-  lb.addEventListener('click',function(){lb.hidden=true});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.hidden=true});
-})();
+<footer class="lay">
+ <svg class="pin" viewBox="0 0 64 64" fill="none" stroke="#7fe3ff" stroke-width="3"><path d="M32 58S14 40 14 26a18 18 0 0 1 36 0c0 14-18 32-18 32Z"/><circle cx="32" cy="26" r="7"/></svg>
+ <h2>Tecnologias estratégicas para negócios locais.</h2>
+ <small>Barreiras-BA · hmasolucoesdigitais@gmail.com</small>
+</footer>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Detalhes"><div class="sh-in"><div class="sh-bar"><button class="x" id="shX" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24" class="ic-st"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div id="shC"></div></div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WA='5577999735965';
+const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+const WAI=`<svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>`;
+const R=v=>'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2});
+
+/* serviços (preços da tabela 2027) */
+const S=[
+ {id:'nfc',t:'Display NFC',c:'Plaquinhas inteligentes',img:'s-nfc',vid:'nfc-video',d:'O cliente encosta o celular e avalia no Google, conecta no Wi-Fi, paga no Pix ou chega na sua página de links.',
+  m:[['L inclinado',89,'10 x 15 cm, acrílico PS Crystal, até 2 QR codes'],['V invertido',89,'8 x 12 x 6 cm, frente e verso, até 4 QR codes'],['L de encaixe',95,'10 x 8 cm, 100% acrílico, encaixe de balcão'],['T invertido',97,'10 x 15 cm, 100% acrílico, frente e verso'],['Personalizado',109,'Modelo e tamanho sob medida, 100% acrílico',1]],
+  n:['Arte personalizada e configuração do NFC e dos QR codes inclusas.','Desconto por quantidade: 10% a partir de 3, 15% a partir de 6 e 20% a partir de 10.','Entrega em até 3 dias úteis.']},
+ {id:'hub',t:'Página de links',c:'Hub Comercial Interativo',img:'s-hub',vid:'hub-video',d:'Uma central com seus links, chave Pix, cardápio, vídeos e produtos. Um QR code e o cliente encontra tudo. Como esta página.',
+  m:[['Hub Comercial Interativo',287.9,'Até 25 fotos e vídeos, botões de links, chave Pix e carrosséis de produtos']],
+  n:['Domínio próprio com o nome da sua empresa: + R$ 89.','Prazo de até 1 dia após receber as informações.']},
+ {id:'sites',t:'Sites',c:'Da landing page ao imersivo',img:'s-sites2',wide:1,d:'Sites rápidos e seguros com a sua identidade, feitos para apresentar seus produtos e fechar vendas.',
+  m:[['Landing Page',697,'Uma página focada em uma oferta ou campanha'],['Essencial',1987,'Até 10 seções com vitrine de produtos'],['Institucional Completo',2697,'Até 12 seções com animações suaves'],['Imersivo Premium',3490,'Até 15 seções, design exclusivo e animações avançadas']],
+  n:['Pagamento: 50% na aprovação e 50% na entrega, ou em até 12x no cartão.','Site e sistema contratados juntos: 15% de desconto.']},
+ {id:'sistemas',t:'Sistemas',c:'Automação com WhatsApp e IA',img:'s-sistemas',d:'Agendamento automático, financeiro completo e atendimento com IA no WhatsApp, tudo conectado ao seu site.',
+  m:[['Sistema de agendamento',1497,'Integrado ao site, Gmail e Google Agenda'],['Sistema financeiro',1697,'Entradas, saídas, gráficos e pagamentos por cartão ou Pix'],['WhatsApp Integrado Automatizado',1997,'Atendimento automático com IA no WhatsApp']],
+  n:['Manutenção e suporte mensal: 1 sistema R$ 147, 2 sistemas R$ 197, 3 sistemas R$ 247.']},
+ {id:'fotos',t:'Fotos e vídeos',c:'Produção profissional em 4K',img:'s-fotos',d:'Fotos e vídeos comerciais profissionais da fachada, do ambiente, da equipe e dos produtos.',
+  m:[['Pacote C',247.9,'30 fotos e 1 vídeo comercial de até 1 minuto'],['Pacote B',369.7,'45 fotos e 2 vídeos comerciais'],['Pacote A',559,'65 fotos e 3 vídeos comerciais']],
+  n:['Produção pontual, em 1 visita.']},
+ {id:'criativos',t:'Criativos',c:'Posts para Instagram',img:'s-criativos2',wide:1,d:'Criativos com visual e ganchos estratégicos para cada função: anúncios, conteúdo informativo, avisos, promoções e lançamentos.',
+  m:[['12 criativos',284.8,'Posts únicos e carrosséis com design exclusivo'],['25 criativos',419,'Posts únicos e carrosséis com design exclusivo'],['40 criativos',517,'Posts únicos e carrosséis com design exclusivo']],n:[]},
+ {id:'google',t:'Google Meu Negócio',c:'Apareça primeiro no Maps',img:'s-google',d:'Perfil completo, verificado e otimizado para você aparecer primeiro no Google e no Maps.',
+  m:[['Criação e otimização',247.9,'Perfil pronto para aparecer no Google e no Maps'],['Transferência de propriedade',239.4,'Para quem perdeu o acesso ao perfil'],['Gestão Econômico',319.9,'Perfil atualizado toda semana',0,1],['Gestão Essencial',449,'Display NFC, fotos profissionais e consultoria',0,1],['Gestão Premium',693.7,'Hub, 2 displays NFC e suporte todos os dias',0,1]],
+  n:['Planos de gestão com prazo mínimo de 3 meses e relatório mensal.']},
+ {id:'manut',t:'Manutenção e monitoramento',c:'Seu site sempre no ar',img:'s-manut',d:'Hospedagem, domínio, segurança, backup e atualizações, com suporte de quem fez o seu site.',
+  m:[['Essencial',147.9,'Até 10 fotos ou vídeos e 4 alterações por mês',0,1],['Gestão Completa',297,'Monitoramento 24h, relatório mensal e suporte todos os dias',0,1]],
+  n:['Fidelidade de 3 meses. No plano anual, 1 mês grátis.']}
+];
+
+/* portfólio */
+const HUB=[['h26','Superavit Contabilidade','https://hmasolucoes.github.io/superavit/'],['h01','Dra. Fernanda Bruno','https://hmasolucoesdigitais.github.io/fernandabruno/'],['h02',"Luah's Semijoias",'https://hmasolucoes.github.io/luahs-barreiras/'],['h03','China do Oeste','https://hmasolucoes.github.io/china-do-oeste/'],['h14','K.A. Conceito','https://hmasolucoes.github.io/ka-conceito/'],['h06','Academia Superação','https://hmasolucoes.github.io/academia-superacao/'],['h09','Gelatos Gourmet','https://hmasolucoes.github.io/gelatos-gourmet/'],['h10',"Temakeria D'Oeste",'https://hmasolucoes.github.io/temakeria-doeste/'],['h24','Luz do Sol Cosméticos','https://hmasolucoes.github.io/luzdosol/'],['h12','Multi-Tech','https://hmasolucoes.github.io/multi-tech/'],['h13','Mercatto Delícia','https://hmasolucoes.github.io/mercatto-delicia/'],['h23','Atacado Peixoto','https://hmasolucoes.github.io/atacadopeixoto/'],['h25','Studio Femme Belli','https://hmasolucoes.github.io/studiofemmebelli/']];
+const PF={
+ hub:HUB.map(([k,t,u])=>({t,d:'Página de links',c:`img/pf/${k}-t.jpg`,full:`img/pf/${k}.jpg`,u})),
+ sites:[{t:'Divina Personal Chef',d:'Site imersivo + agendamento',c:'img/pf/sites-divina.jpg',u:'https://divinatemperar.com.br/'},{t:'Mutá Tattoo & Piercing',d:'Site imersivo',c:'img/pf/sites-muta.jpg'},{t:'Multi-Tech',d:'Site institucional com catálogo',c:'img/pf/sites-mt.jpg'},{t:'Espaço Terapêutico Luana Neves',d:'Landing page',c:'img/pf/luana1.jpg',u:'https://luananeves.bolt.host'}],
+ nfc:[...[['visao','Instituto Visão Solidária'],['temakeria',"Temakeria D'Oeste"],['ka','K.A. Conceito'],['multitech','Multi-Tech'],['luahs',"Luah's Semijoias"],['fernanda','Dra. Fernanda Bruno'],['femmebelli','Studio Femme Belli'],['luzdosol','Luz do Sol Cosméticos'],['luzdosol-pop','Luz do Sol Pop'],['china','China do Oeste'],['gelatos','Gelatos Gourmet'],['superacao','Academia Superação'],['oticas-reis','Óticas Reis'],['neto','Martelinho de Ouro Neto'],['tapiocaria','Tapiocaria da Paizinha']].map(([k,t])=>['c-'+k,t]),
+  ...[['padrao-google','Modelo Google',10],['jakson','Barbearia Jakson'],['hma','HMA Soluções Digitais'],['portela-car','Portela Car'],['daniel-barber','Daniel Barber'],['casa-triunfante','Casa Triunfante'],['indio-barber','O Índio Barbearia'],['clube-alicate','Clube Alicate'],['malta','Malta'],['luna-baby','Luna Baby'],['tabacaria-cais','Tabacaria do Cais'],['rodrigo-lanches','Rodrigo Lanches'],['marmita-delza','Marmita da Delza'],['salao-mattos','Salão Mattos'],['barbearia-mattos','Barbearia Mattos'],['mello-pelegrini','Mello Pelegrini'],['casa-pelegrini','Casa Pelegrini'],['bordados','Bordados & Cia'],['spa-beauty','Spa Beauty'],['isy','Espaço Isy'],['luana-neves','Luana Neves'],['igor','Studio Igor Soares'],['henrique-motos','Henrique Motos'],['planeta-motos','Planeta Motos'],['auto-escola','Autoescola Barreiras'],['zhurka','Zhurka']].map(([k,t,n])=>['d-'+k,t,n])]
+  .map(([k,t,n])=>({t,d:n?`Mais de ${n} empresas com este modelo`:'Display NFC',c:`img/pf/${k}.jpg`,n}))
+};
+const PFI={hub:'+ de 40 HUBs Comerciais.',sites:'Sites imersivos, institucionais e landing pages.',nfc:'+ de 50 displays NFC.'};
+
+const frame=(src,alt)=>`<img class="bl" src="${src}" alt="" aria-hidden="true" loading="lazy"><img class="fg" src="${src}" alt="${esc(alt)}" loading="lazy">`;
+
+/* carrossel curvo infinito: gira sozinho devagar, arrasta com mouse ou dedo, setas andam um card */
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches,SPEED=26;
+function carousel(tr,onMid,onOpen){
+ let n=0,pos=0,cw=0,setW=0,drag=null,moved=0,tw=null,vel=0,last=-1,vis=true,t0=0;
+ const strip=document.createElement('div');strip.className='strip';tr.appendChild(strip);
+ const meas=()=>{const sl=strip.firstElementChild;if(!sl)return;cw=sl.offsetWidth;setW=cw*n};
+ const wrap=()=>{if(!setW)return;while(pos>=2*setW){pos-=setW;if(tw){tw.a-=setW;tw.b-=setW}}while(pos<setW){pos+=setW;if(tw){tw.a+=setW;tw.b+=setW}}};
+ function draw(){wrap();strip.style.transform=`translate3d(${tr.clientWidth/2-cw/2-pos}px,0,0)`;
+  const sl=strip.children,c0=Math.floor(pos/cw);
+  for(let k=0;k<sl.length;k++){const d=(k*cw-pos)/cw,a=Math.abs(d),c=sl[k].firstElementChild;
+   if(a>5){if(c._v){c.style.visibility='hidden';c._v=0}continue}
+   if(!c._v){c.style.visibility='';c._v=1}
+   const am=Math.min(a,3);c.style.transform=`translateZ(${-am*90}px) rotateY(${Math.max(-50,Math.min(50,-d*24))}deg) scale(${1-am*.06})`;c.style.opacity=1-Math.max(0,a-1.6)*.45;c.classList.toggle('mid',a<.5)}
+  const m=((Math.round(pos/cw)%n)+n)%n;if(m!==last){last=m;onMid(m)}}
+ function tick(t){const dt=Math.min(.05,(t-(t0||t))/1000);t0=t;
+  if(n&&vis&&!document.getElementById('sheet').classList.contains('open')){
+   if(tw){const k=Math.min(1,(t-tw.s)/tw.d),e=1-Math.pow(1-k,3);pos=tw.a+(tw.b-tw.a)*e;if(k>=1)tw=null}
+   else if(!drag){if(Math.abs(vel)>5){pos+=vel*dt;vel*=Math.pow(.04,dt)}else{vel=0;if(!RM)pos+=SPEED*dt}}
+   draw()}
+  requestAnimationFrame(tick)}
+ const go=to=>{tw={a:pos,b:to,s:performance.now(),d:560};vel=0};
+ tr._step=d=>go((Math.round(pos/cw)+d)*cw);
+ tr._set=html=>{strip.innerHTML=html+html+html;n=strip.children.length/3;for(let k=0;k<strip.children.length;k++){const b=strip.children[k].firstElementChild;if(k<n||k>=2*n)b.tabIndex=-1}meas();pos=setW+cw;tw=null;vel=0;last=-1;draw()};
+ tr.addEventListener('pointerdown',e=>{if(e.button)return;drag={x:e.clientX,p:pos,lx:e.clientX,lt:performance.now()};moved=0;tw=null;vel=0});
+ addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(Math.abs(dx)>6){moved=1;tr.classList.add('drag')}
+  if(moved){pos=drag.p-dx;const now=performance.now(),dt=(now-drag.lt)/1000;if(dt>0){vel=.7*vel+.3*(-(e.clientX-drag.lx)/dt)}drag.lx=e.clientX;drag.lt=now}});
+ const up=()=>{if(!drag)return;drag=null;tr.classList.remove('drag');if(!moved)vel=0};addEventListener('pointerup',up);addEventListener('pointercancel',up);
+ tr.addEventListener('click',e=>{if(moved){e.preventDefault();moved=0;return}const c=e.target.closest('.card');if(!c)return;
+  onOpen(+c.dataset.i,c)});
+ tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();tr._step(e.key==='ArrowRight'?1:-1)}});
+ tr.addEventListener('focusin',e=>{const c=e.target.closest('.card');if(c&&!drag){const k=[...strip.children].indexOf(c.parentNode);go(k*cw)}});
+ new IntersectionObserver(es=>{vis=es[0].isIntersecting}).observe(tr);
+ addEventListener('resize',()=>{const r=setW?pos/setW:0;meas();pos=r*setW;draw()});
+ requestAnimationFrame(tick);return tr}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.n)._step(+b.dataset.d)));
+
+/* serviços */
+const svcT=$('#svcT'),svcD=$('#svcD');
+carousel(svcT,i=>{svcD.textContent=S[i].d},(i,c)=>openSheet(c,svcHTML(S[i])));
+svcT._set(S.map((s,i)=>`<div class="slot"><button class="card" type="button" data-i="${i}" aria-label="${esc(s.t)}"><div class="fr">${frame(`img/${s.img}.jpg`,s.t)}<div class="pill"><b>${esc(s.t)}</b><small>${esc(s.c)}</small></div></div></button></div>`).join(''));
+function svcHTML(s){
+ const media=s.vid?`<div class="media"><video src="img/${s.vid}.mp4" poster="img/${s.vid}.jpg" controls playsinline muted preload="none"></video></div>`:`<div class="media${s.wide?'':' r45'}">${frame(`img/${s.img}.jpg`,s.t).replace(/ loading="lazy"/g,'')}</div>`;
+ const mods=s.m.map(([n,p,sp,from,mo])=>`<div class="mod"><div><b>${esc(n)}</b><small>${esc(sp)}</small></div><span class="pr">${from?'<i>a partir de</i>':''}${R(p)}${mo?'<i>por mês</i>':''}</span></div>`).join('');
+ return `${media}<p class="cat">${esc(s.c)}</p><h3>${esc(s.t)}</h3><p class="lead">${esc(s.d)}</p><div class="mods">${mods}</div>${s.n.length?`<ul class="notes">${s.n.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+  <a class="wa-cta" href="${wa(`Olá! Vim pela página de links da HMA e quero saber mais sobre ${s.t}.`)}" target="_blank" rel="noopener">${WAI}Pedir orçamento no WhatsApp</a>
+  <a class="sec-cta" href="https://hma.bolt.host" target="_blank" rel="noopener">Ver tudo no site da HMA</a>`;
+}
+
+/* portfólio */
+const pfT=$('#pfT'),pfD=$('#pfD');let tab='hub';
+function pfRender(){const L=PF[tab];pfT.className='track pf'+(tab==='sites'?' wide':'')+(tab==='hub'?' phone':'');
+ pfT._set(L.map((p,i)=>`<div class="slot"><button class="card" type="button" data-i="${i}" aria-label="${esc(p.t)}"><div class="fr">${p.n?`<span class="badge">+${p.n}</span>`:''}${tab==='hub'?`<img class="fg" src="${p.c}" alt="${esc(p.t)}" loading="lazy">`:frame(p.c,p.t)}${tab==='hub'?'':`<div class="pill"><b>${esc(p.t)}</b><small>${esc(p.d)}</small></div>`}</div></button></div>`).join(''));
+ $('#pfInfo').textContent=PFI[tab];}
+carousel(pfT,i=>{const p=PF[tab][i];if(p)pfD.textContent=(tab==='hub'?'Toque para ver por dentro.':p.t+(p.u?' · toque para ver por dentro.':' · toque para ampliar.'))},(i,c)=>pfOpen(i,c));
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{tab=b.dataset.t;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));pfRender()}));
+function pfOpen(i,c){const p=PF[tab][i];
+ const media=tab==='hub'?`<div class="scroller" id="scr"><img src="${p.full}" alt="Página de links da ${esc(p.t)}, inteira"></div>`:`<div class="media${tab==='nfc'?' r45':''}">${tab==='nfc'?frame(p.c,p.t).replace(/ loading="lazy"/g,''):`<img src="${p.c}" alt="${esc(p.t)}" style="width:100%">`}</div>`;
+ openSheet(c,`${media}<p class="cat">${tab==='hub'?'Página de links':tab==='sites'?'Site':'Display NFC'}</p><h3>${esc(p.t)}</h3><p class="lead">${esc(p.d)}</p>${p.u?`<a class="sec-cta" href="${p.u}" target="_blank" rel="noopener">${tab==='hub'?'Abrir a página':'Abrir o site'} ↗</a>`:''}
+  <a class="wa-cta" href="${wa(`Olá! Vi o trabalho da ${p.t} na página da HMA e quero um assim para a minha empresa.`)}" target="_blank" rel="noopener">${WAI}Quero um assim</a>`);
+ if(tab==='hub')autoScroll();
+}
+pfRender();
+/* página de links rola sozinha dentro do celular até alguém tocar */
+let asr=0;function autoScroll(){const s=$('#scr');if(!s||matchMedia('(prefers-reduced-motion:reduce)').matches)return;let y=0,t0=0;const stop=()=>{cancelAnimationFrame(asr);asr=-1};
+ s.addEventListener('pointerdown',stop,{once:true});s.addEventListener('wheel',stop,{once:true});asr=0;
+ const f=t=>{if(asr<0)return;if(!t0)t0=t;if(t-t0>900){y+=.7;s.scrollTop=y;if(y>=s.scrollHeight-s.clientHeight)return}asr=requestAnimationFrame(f)};asr=requestAnimationFrame(f)}
+
+/* tela que cresce a partir do card (FLIP com clip-path) */
+const sh=$('#sheet'),shC=$('#shC');let from=null,lastFocus=null;
+function clip(el){const r=el.getBoundingClientRect();return `inset(${r.top}px ${innerWidth-r.right}px ${innerHeight-r.bottom}px ${r.left}px round 22px)`}
+function openSheet(card,html){lastFocus=card;from=card.querySelector('.fr');shC.innerHTML=html;sh.scrollTop=0;sh.classList.add('open');document.documentElement.style.overflow='hidden';
+ const a=sh.animate([{clipPath:clip(from)},{clipPath:'inset(0 0 0 0 round 0px)'}],{duration:560,easing:'cubic-bezier(.2,.8,.2,1)'});
+ requestAnimationFrame(()=>sh.classList.add('show'));a.finished.catch(()=>{});$('#shX').focus({preventScroll:true})}
+function closeSheet(){if(!sh.classList.contains('open'))return;asr=-1;sh.classList.remove('show');shC.querySelectorAll('video').forEach(v=>v.pause());
+ const a=sh.animate([{clipPath:'inset(0 0 0 0 round 0px)'},{clipPath:clip(from)}],{duration:420,easing:'cubic-bezier(.4,0,.2,1)'});
+ const end=()=>{sh.classList.remove('open');document.documentElement.style.overflow='';lastFocus&&lastFocus.focus({preventScroll:true})};a.finished.then(end,end)}
+$('#shX').addEventListener('click',closeSheet);addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet()});
+
+/* Pix */
+
+/* seções entram em camadas */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('on');io.unobserve(en.target)}}),{threshold:.12});
+document.querySelectorAll('.lay').forEach(el=>io.observe(el));
+/* brilho do fundo anda mais devagar que a página */
+const g1=$('.g1');let pr=0;addEventListener('scroll',()=>{if(pr)return;pr=requestAnimationFrame(()=>{pr=0;const y=scrollY;g1.style.transform=`translateY(${y*.25}px)`})},{passive:true});
+
+/* fundo: textura de pontos em ondas desenhada uma vez; o movimento é só CSS (leve) */
+setTimeout(()=>{try{const W=1400,H=1000,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');const GX=9,GY=6;
+ for(let i=0;i<W;i+=GX)for(let y=0;y<H;y+=GY){const ph=y*2*Math.PI/H*3+i*2*Math.PI/W*2,ph2=y*2*Math.PI/H*1-i*2*Math.PI/W*3;
+  const px=(i+Math.sin(ph)*14+Math.sin(ph2)*20+W)%W,cr=.35+.65*(Math.abs(Math.cos(ph))*.45+Math.abs(Math.cos(ph2))*.55),a=cr*cr;
+  if(a<.12)continue;x.fillStyle=`rgba(${60+a*70|0},${130+a*100|0},255,${(a*.9).toFixed(2)})`;const z=1+a*1.4;x.fillRect(px,y,z,z)}
+ const u=c.toDataURL('image/png');document.querySelectorAll('.tex').forEach(t=>t.style.backgroundImage=`url(${u})`)}catch(e){}},60);
+/* abertura: o anel se desenha, a logo acende */
+const boot=$('#boot');let seen=false;try{seen=sessionStorage.getItem('hmaBoot')}catch{}
+if(seen||matchMedia('(prefers-reduced-motion:reduce)').matches)boot.remove();
+else{try{sessionStorage.setItem('hmaBoot',1)}catch{}const out=()=>{boot.classList.add('out');setTimeout(()=>boot.remove(),700)};setTimeout(out,1700);boot.addEventListener('click',out)}
+}
 </script>
-<script>(function(){var ac;document.addEventListener('pointerdown',function(ev){if(!ev.target.closest('a,button,summary'))return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type='triangle';o.frequency.setValueAtTime(2400,t);g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.001,t+.02);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.025)}catch(x){}});})();</script>
-<script>(function(){var els=document.querySelectorAll(".rv");if(!("IntersectionObserver"in window)){els.forEach(function(e){e.classList.add("on")});return}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();</script><script>(function(){document.querySelectorAll(".car").forEach(function(c){var t=c.querySelector(".trk"),k=[].slice.call(t.children),d=c.querySelector(".dts"),n=Math.min(k.length,8),dots=[],paused=false,tm;
-for(var i=0;i<n;i++){(function(i){var e=document.createElement("i");e.onclick=function(){go(Math.round(i*(k.length-1)/(n-1)))};d.appendChild(e);dots.push(e)})(i)}
-function cur(){var x=t.scrollLeft+t.clientWidth/2,b=0,m=1e9;k.forEach(function(e,i){var dd=Math.abs(e.offsetLeft+e.offsetWidth/2-x);if(dd<m){m=dd;b=i}});return b}
-function go(i){i=Math.max(0,Math.min(k.length-1,i));var e=k[i];t.scrollTo({left:e.offsetLeft-(t.clientWidth-e.offsetWidth)/2,behavior:"smooth"})}
-function upd(){var i=cur(),a=Math.round(i*(n-1)/(k.length-1));dots.forEach(function(e,j){e.className=j===a?"on":""})}
-t.addEventListener("scroll",function(){clearTimeout(tm);tm=setTimeout(upd,60)},{passive:true});upd();
-c.querySelector(".pv").onclick=function(){go(cur()-1)};c.querySelector(".nx").onclick=function(){go(cur()+1)};
-["pointerdown","touchstart","mouseenter","focusin"].forEach(function(ev){c.addEventListener(ev,function(){paused=true},{passive:true})});
-c.addEventListener("mouseleave",function(){paused=false});
-var ms=+c.dataset.auto||4000,vis=false;
-if("IntersectionObserver"in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting},{threshold:.4}).observe(c);
-setInterval(function(){if(paused||!vis||document.hidden||matchMedia("(prefers-reduced-motion:reduce)").matches)return;var i=cur();go(i>=k.length-1?0:i+1)},ms)})})();</script></body>
+</body>
 </html>

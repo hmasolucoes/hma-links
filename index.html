@@ -109,6 +109,13 @@ h1{margin:14px 0 4px;font:800 clamp(22px,6.4vw,30px)/1.1 var(--fd);letter-spacin
 .pix .t{flex:1}
 .pix b{display:block;font:700 15px var(--fd)}
 .pix code{font:600 15px var(--fb);color:#dbe7ff;white-space:nowrap;user-select:all}
+.pfb{text-decoration:none;color:inherit;transition:transform .3s var(--ease),box-shadow .3s}
+.pfb:hover{transform:translateY(-3px);box-shadow:0 20px 50px rgba(10,108,255,.3)}
+.pfb .tile svg{fill:none;stroke:#7fd8ff}
+.pfb code{white-space:normal}
+.arw{flex:none;width:22px;height:22px;fill:none;stroke:var(--cy);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pix+.pix{margin-top:12px}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
 .copy{flex:none;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid rgba(63,210,255,.4);background:rgba(63,210,255,.1);font:700 13.5px var(--fd);cursor:pointer;transition:.2s}
 .copy:hover{background:rgba(63,210,255,.2)}
 .copy.ok{background:#0a6cff;border-color:#0a6cff}
@@ -248,6 +255,12 @@ footer small{color:var(--g2)}
    <span class="cta">Deixar minha avaliação <svg width="18" height="18" viewBox="0 0 24 24" class="ic-st"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
   </a>
 
+
+  <a class="glass pix pfb lay" href="#portfolio">
+   <span class="tile"><svg viewBox="0 0 24 24" class="ic-st"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6H9l2 2h8.5A1.5 1.5 0 0 1 21 9.5v8A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M3 11h18"/></svg></span>
+   <div class="t"><b>Portfólio</b><code>HUBs, sites e displays NFC que já fizemos</code></div>
+   <svg class="arw" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
 
   <section class="glass pix lay" aria-label="Chave Pix">
    <span class="tile"><svg viewBox="0 0 24 24"><path d="M5.283 18.36a3.505 3.505 0 0 0 2.493-1.032l3.6-3.6a.684.684 0 0 1 .946 0l3.613 3.613a3.504 3.504 0 0 0 2.493 1.032h.71l-4.56 4.56a3.647 3.647 0 0 1-5.156 0L4.85 18.36ZM18.428 5.627a3.505 3.505 0 0 0-2.493 1.032l-3.613 3.614a.67.67 0 0 1-.946 0l-3.6-3.6A3.505 3.505 0 0 0 5.283 5.64h-.434l4.573-4.572a3.646 3.646 0 0 1 5.156 0l4.559 4.559ZM1.068 9.422 3.79 6.699h1.492a2.483 2.483 0 0 1 1.744.722l3.6 3.6a1.73 1.73 0 0 0 2.443 0l3.614-3.613a2.482 2.482 0 0 1 1.744-.723h1.767l2.737 2.737a3.646 3.646 0 0 1 0 5.156l-2.736 2.736h-1.768a2.482 2.482 0 0 1-1.744-.722l-3.613-3.613a1.77 1.77 0 0 0-2.444 0l-3.6 3.6a2.483 2.483 0 0 1-1.744.722H3.791l-2.723-2.723a3.646 3.646 0 0 1 0-5.156"/></svg></span>
